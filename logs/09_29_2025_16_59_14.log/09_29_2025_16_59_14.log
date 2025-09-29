@@ -1,0 +1,54 @@
+[ 2025-09-29 16:59:15,838 ] 25 root - INFO - Data Ingestion Working Started
+[ 2025-09-29 16:59:15,855 ] 34 root - INFO - Training and Testing
+[ 2025-09-29 16:59:15,864 ] 11 root - INFO - Training and Testing Array ('artifacts\\train.csv', 'artifacts\\test.csv')
+[ 2025-09-29 16:59:15,871 ] 57 root - INFO - Read train and test data completed
+[ 2025-09-29 16:59:15,876 ] 58 root - INFO - Train DataFrame Head : 
+               names  age  total_purchase  account_manager  years  num_sites                                                  location                         company  churn  days  tenure_years
+0    Jasmin Sullivan   43         9891.30                0   5.75         11        22500 Paul Port Apt. 531 Nolanmouth, LA 85060-3073                     Bailey-Rose      0  3836     10.509589
+1    Richard Jackson   46         7638.13                1   4.91          9                   8169 Catherine Dam Grantville, MN 89963                     Riley Group      0  6773     18.556164
+2  Jennifer Anderson   38        11803.58                1   6.97          6              521 Charles Lakes Lake Michaelland, NE 42708  Stewart, Sanchez and Valentine      0  3576      9.797260
+3      William Lyons   43         6298.75                1   4.51          9  2758 Williams Heights Apt. 571 Colleenton, AK 36124-5765        Brown, Conner and Torres      0  3840     10.520548
+4  Mrs. Sherri Zhang   48        11316.41                1   4.74         10                           Unit 8716 Box 6865 DPO AE 33780    Rodriguez, Acosta and Guerra      0  6280     17.205479
+[ 2025-09-29 16:59:15,879 ] 59 root - INFO - Test DataFrame Head : 
+             names  age  total_purchase  account_manager  years  num_sites                                                     location                  company  churn  days  tenure_years
+0     Amber Spears   41        13365.66                1   8.36          9          455 Garcia Via Suite 177 Lake Jefferyside, MN 81187                 Gray Inc      1  6274     17.189041
+1      Joshua Lang   49        11695.04                1   5.64          9             126 Mooney Corners Port Anthonyborough, SD 31819         Simmons and Sons      0  6562     17.978082
+2     Jason Garcia   43         9347.89                1   4.17          8          751 Robert Lock Suite 515 Smithmouth, KS 83199-2220            Reid and Sons      0  6097     16.704110
+3  Curtis Robinson   37        10565.59                0   4.76         10  59027 Andrea Neck Apt. 438 North Makaylaside, OR 67470-1233         Pearson-Gonzales      0  7184     19.682192
+4    Raymond Berry   41         7777.37                0   4.81         12           75210 Mark Mill Apt. 397 Donnamouth, MA 40404-7466  Evans, Logan and Wilson      1  4270     11.698630
+[ 2025-09-29 16:59:15,879 ] 60 root - INFO - Obtaining preprocessing object
+[ 2025-09-29 16:59:15,879 ] 27 root - INFO - Data Transformation Working is started
+[ 2025-09-29 16:59:15,879 ] 32 root - INFO - Pipeline is initiated
+[ 2025-09-29 16:59:15,880 ] 46 root - INFO - pipeline is completed
+[ 2025-09-29 16:59:15,910 ] 79 root - INFO - Applying the preprocessing training and testing data
+[ 2025-09-29 16:59:15,996 ] 16 root - INFO - Training and Testing (array([[0.20584161695535522, -0.09594802747451114, -0.9565007145952775,
+        ..., 'Bailey-Rose', 3836, 10.50958904],
+       [0.702066943544157, -1.0290970125794576, 1.0454775252553032, ...,
+        'Riley Group', 6773, 18.55616438],
+       [-0.6212005940259809, 0.6960215714623149, 1.0454775252553032, ...,
+        'Stewart, Sanchez and Valentine', 3576, 9.797260274],
+       ...,
+       [-0.4557921518297137, 1.494447759417185, 1.0454775252553032, ...,
+        'Welch-Larsen', 5116, 14.01643836],
+       [-0.9520174784185155, 1.1416960149579838, -0.9565007145952775,
+        ..., 'Clements-Summers', 4465, 12.23287671],
+       [0.04043317475908799, -1.4444640035837564, -0.9565007145952775,
+        ..., 'Shaw-Rivera', 7006, 19.19452055]],
+      shape=(630, 1889), dtype=object), array([[-0.12497526743717925, 1.342956053393432, 1.0454775252553032, ...,
+        'Gray Inc', 6274, 17.1890411],
+       [1.1982922701329586, 0.651069796477165, 1.0454775252553032, ...,
+        'Simmons and Sons', 6562, 17.97808219],
+       [0.20584161695535522, -0.3210009484684348, 1.0454775252553032,
+        ..., 'Reid and Sons', 6097, 16.70410959],
+       ...,
+       [-0.6212005940259809, 0.5127231921489037, -0.9565007145952775,
+        ..., 'Miranda-Sloan', 6263, 17.15890411],
+       [-0.7866090362222482, -1.267456553531672, 1.0454775252553032, ...,
+        'Johnson Group', 6502, 17.81369863],
+       [0.702066943544157, 0.22897701935015735, -0.9565007145952775, ...,
+        'Herring, Lee and Taylor', 3949, 10.81917808]],
+      shape=(270, 1889), dtype=object))
+[ 2025-09-29 16:59:15,996 ] 27 root - INFO - splitting data into dependant and in-dependant features variable from the train and test set
+[ 2025-09-29 16:59:15,996 ] 31 root - INFO - X_train and Y_train are splitting into dependant and in-dependant
+[ 2025-09-29 16:59:16,034 ] 39 root - ERROR - Error in Evaluate model
+[ 2025-09-29 16:59:16,034 ] 61 root - INFO - Error in model training Error occured in python script name [d:\datascience\ml_project\customer churn\src\utils.py] line number [26] error message [could not convert string to float: 'Jasmin Sullivan']

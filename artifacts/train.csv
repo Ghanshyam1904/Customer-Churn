@@ -1,0 +1,631 @@
+names,age,total_purchase,account_manager,years,num_sites,location,company,churn,days,tenure_years
+Jasmin Sullivan,43,9891.3,0,5.75,11,"22500 Paul Port Apt. 531 Nolanmouth, LA 85060-3073",Bailey-Rose,0,3836,10.50958904
+Richard Jackson,46,7638.13,1,4.91,9,"8169 Catherine Dam Grantville, MN 89963",Riley Group,0,6773,18.55616438
+Jennifer Anderson,38,11803.58,1,6.97,6,"521 Charles Lakes Lake Michaelland, NE 42708","Stewart, Sanchez and Valentine",0,3576,9.797260274
+William Lyons,43,6298.75,1,4.51,9,"2758 Williams Heights Apt. 571 Colleenton, AK 36124-5765","Brown, Conner and Torres",0,3840,10.52054795
+Mrs. Sherri Zhang,48,11316.41,1,4.74,10,Unit 8716 Box 6865 DPO AE 33780,"Rodriguez, Acosta and Guerra",0,6280,17.20547945
+Holly Flores,47,15878.11,1,2.05,8,"37362 Anthony Corner Suite 462 Port Saraton, ND 49109-1547",Reyes-Crawford,0,4879,13.36712329
+Kenneth Wilkerson,42,11670.32,0,5.51,7,Unit 8005 Box 5636 DPO AA 90315-7695,"Aguilar, Kelly and Fuentes",0,4161,11.4
+James Hensley,46,8951.42,0,4.13,8,"62940 Hill Alley Apt. 148 South Laurahaven, OR 94753-3273",Leblanc-Torres,0,6051,16.57808219
+Jose Lee,45,12455.38,0,3.26,11,"036 Hunter Heights Suite 701 New Rickey, HI 95539-9622",Nelson LLC,1,3869,10.6
+Mary Allen,37,7189.31,0,6.87,10,"421 Scott Prairie Christinaville, FM 11471-2940","Alvarado, Davis and Johnson",0,3557,9.745205479
+Misty Tate,40,5218.49,0,3.8,10,"12915 Jeffrey Canyon Blackshire, AS 18084",Soto PLC,0,6892,18.88219178
+Beverly Hall,33,8556.73,0,4.21,9,"145 Kelly Crest Apt. 419 Madelinehaven, OH 55835-0109","Johnson, Ingram and Hart",0,6793,18.6109589
+Rodney Miller,34,9401.99,1,8.25,9,"10592 Kimberly Fields Suite 700 New Ericchester, GA 52658-8666","Leonard, Martinez and Bush",0,4839,13.25753425
+Robin Rowe,30,7960.64,1,2.72,10,"87953 Fuller Turnpike Apt. 510 Russellstad, MH 32784-9434","Bradley, Mejia and Williams",1,3454,9.463013699
+Elizabeth Moore,47,8235.74,1,6.2,10,"582 Kimberly Lodge Apt. 082 East Victoriastad, NH 73555","Young, Porter and Hill",1,6551,17.94794521
+Kyle Hinton,43,10491.4,1,4.23,8,"7029 Fowler Pike Heathermouth, OK 59658-7247","Woods, Herrera and Fritz",0,4033,11.04931507
+Joseph Anderson,48,8093.03,1,4.26,8,"1317 Mcdaniel Plaza Suite 219 Colleenview, TX 81040-7425",Ingram LLC,0,3273,8.967123288
+Charles Whitney,39,8667.02,0,6.82,10,"8006 Erin Pass Apt. 415 South Karen, LA 27331-0907",Christensen-Mccann,1,5820,15.94520548
+Mark Murray,39,8930.49,1,5.71,10,"3444 Delgado Squares Apt. 967 Pageville, MI 59677",Lawson Inc,0,3946,10.8109589
+Darlene Evans,44,12721.55,0,5.18,11,"950 Christina Viaduct Anastad, IL 03324-2274",Dunlap and Sons,1,5271,14.44109589
+Kenneth Graham,50,9641.61,0,3.09,5,"43996 Parks Spring Hooperland, TX 05090-6018",King-Atkinson,0,5590,15.31506849
+Lauren Walker,37,6362.93,1,6.8,7,"599 Graham Courts North Katherine, WI 92642",Young-Newman,0,6633,18.17260274
+Terry Diaz,46,11401.63,0,6.13,5,USNV Rose FPO AP 67907-1654,"Charles, Cruz and Marshall",0,4108,11.25479452
+Frank Mann MD,43,8007.18,1,5.45,8,"40205 Sellers Ville Apt. 983 Melanieview, DC 06529","Carter, Johnson and Franklin",0,6012,16.47123288
+Matthew Clayton,41,8996.04,1,6.19,9,"866 Huffman Ports Suite 795 South Stacyport, KS 32492",Morgan and Sons,0,5276,14.45479452
+Douglas Lee,48,6783.99,1,3.89,8,"088 Ayala Crossroad Lindafurt, MI 82946-5835","Jensen, Morton and Edwards",0,4932,13.51232877
+Jessica Horton,43,6992.09,1,6.84,11,Unit 7652 Box 7117 DPO AP 06955-1878,Jackson Group,1,5639,15.44931507
+Bobby Christian,35,12107.03,0,5.82,9,"PSC 8568, Box 1611 APO AA 56585-0874","Freeman, Lam and Jenkins",0,5315,14.56164384
+Eric Butler,44,11331.58,1,5.23,11,"4846 Savannah Road West Justin, IA 87713-3460",Reynolds-Sheppard,1,3220,8.821917808
+Jessica Sharp,34,9265.59,0,5.77,8,"597 Jones Passage Apt. 958 Fischerbury, AK 60046",Pittman Inc,0,4480,12.2739726
+Robert Terry,44,6517.22,0,4.55,12,"3480 Joseph Hollow South Stanley, ME 17014-2360",Cole-Hartman,0,5638,15.44657534
+Sandra Williams,37,11145.95,1,5.87,11,"0728 Melton Avenue Robertville, KY 71675-3667",Baker Ltd,1,4645,12.7260274
+Claire Rivera,48,13743.12,1,4.83,7,"35166 Roberta Skyway Coreyfort, MO 59637-8470","Wade, Rowland and Jenkins",0,3415,9.356164384
+Julie Moore,40,8911.91,0,6.99,10,"67368 Karen Ford Suite 722 Gonzalezfort, MH 57379-8391",Huynh Inc,0,3965,10.8630137
+Jeremy Singleton,46,13547.39,0,2.67,8,"067 Samuel Greens New Prestonchester, DC 50364-5698",Mckinney-Thompson,0,4909,13.44931507
+Randall Weber,34,12983.26,1,6.53,13,"447 Lane Street Apt. 689 East Christopher, MI 80796","Torres, Villanueva and Velasquez",1,6559,17.96986301
+Richard Odonnell,38,7605.49,0,6.99,10,"0297 Mendoza Motorway Lisastad, IN 31184-3807","Lewis, West and Snyder",0,4217,11.55342466
+Mary Griffin,49,6283.67,0,6.35,11,"91062 Michelle Underpass Lloydmouth, ND 88737",Mathews-Clark,0,6840,18.73972603
+Elizabeth Kennedy,47,11335.97,0,6.84,6,"07770 Henry Ways Suite 523 Larsonchester, NE 05818","Davis, Curry and Wallace",0,4113,11.26849315
+Tracy Jones,39,6127.84,0,4.22,9,"417 Eric Overpass Williamfurt, MT 69664","Thompson, Bailey and Hernandez",0,5173,14.17260274
+Adam Gomez,48,6495.01,1,5.57,12,"2889 Coffey Parks Browningmouth, VT 14924-9744",Thompson Group,1,4618,12.65205479
+Erik Martinez,41,6535.91,0,4.83,11,"9780 Michelle Gateway Apt. 049 Lake Gabriellemouth, OK 06225",Martinez-Roberts,0,4242,11.62191781
+Julie Francis,40,12925.64,0,4.04,7,"6656 Edward Manors Apt. 704 Flynnshire, GA 70372","Frank, Knox and Robinson",0,4580,12.54794521
+William Perkins,42,9625.89,1,5.84,9,"54740 Jeffrey Place Apt. 914 Amandaland, MI 87447",Mills-Howe,0,4256,11.66027397
+Jason Jones MD,55,16838.94,1,6.66,8,"52454 Jessica Passage Apt. 097 Mitchellburgh, AS 30584-9004",Brown-Richardson,1,6568,17.99452055
+Sonya Lewis,48,9282.99,0,4.32,6,"191 Timothy Villages Suite 755 New Jamestown, NY 42120-2598","Bowman, White and Shepherd",0,3663,10.03561644
+Megan Tucker,38,11386.56,0,8.82,9,"63080 Christopher Fork Suite 353 Jacobshire, TN 98279-1399",Taylor-Guerrero,1,5061,13.86575342
+Ann White,43,8950.33,0,6.76,9,"91968 Pena Stream Apt. 094 New Justin, GU 24101",Hancock LLC,0,6305,17.2739726
+Amy Griffin,48,4771.65,0,3.77,12,"062 Trevor Falls Suite 665 North Mathewchester, MH 93744",Larson-Hall,1,6677,18.29315068
+Katie Nichols,48,8465.53,1,4.98,9,"PSC 5066, Box 5675 APO AP 96072-8914",Murray Inc,0,6231,17.07123288
+Martha Green,54,11856.28,0,6.19,8,USCGC Patrick FPO AP 72386,"Anderson, Webb and Gordon",0,4216,11.55068493
+Katie Khan,40,10762.29,0,5.02,7,"05418 Smith Brooks Richardfurt, DE 40166-1384","Gutierrez, Jones and Winters",0,3885,10.64383562
+Lindsey Day,55,11158.5,1,4.86,10,"85934 Dakota Mall Timothyville, MI 72421","Thompson, Hansen and Sanchez",1,6840,18.73972603
+Allison Clark DDS,43,14241.75,0,3.73,12,"PSC 9202, Box 1991 APO AA 75619",Robinson-Perez,0,7020,19.23287671
+Mark Gordon,41,10028.23,1,5.52,9,"56171 Hunt Fall Herreratown, OR 59549",Cole-Johnson,0,6517,17.85479452
+Jennifer Wood,48,11585.16,0,4.61,9,Unit 5568 Box 1967 DPO AE 15638,"Gray, Campbell and Chandler",0,4948,13.55616438
+Shawn Chavez,44,14036.28,1,7.25,10,"42028 Hampton Flat Apt. 206 North Samuelburgh, ME 73072","Carter, Murphy and Valenzuela",1,6086,16.6739726
+Sarah Flores,40,11527.08,1,5.04,8,USNV Morgan FPO AE 62096-4614,"Cervantes, Rice and Strickland",0,6526,17.87945205
+Jennifer Bradley,48,10399.19,1,5.07,11,"PSC 4851, Box 1322 APO AP 39599","Huff, Rowland and Taylor",0,3865,10.5890411
+David Hernandez,36,12192.94,1,6.46,9,"719 Kenneth Port Suite 911 New Micheal, GU 32134",Lane and Sons,0,3863,10.58356164
+Rachel Hull,40,7819.46,1,4.77,9,"02794 Edward Summit Suite 660 Victoriahaven, TN 44165",Taylor LLC,0,4106,11.24931507
+Kevin Hebert,41,11316.69,0,6.23,10,"281 Phyllis Port West Jessica, VT 75528-7229",Castro-Kline,0,6742,18.47123288
+Michelle Berry,42,9635.87,1,2.43,9,"091 Mark Drive Suite 656 East Mirandaton, LA 67137-0061",Clark and Sons,0,4310,11.80821918
+James Griffin,52,9519.64,0,5.61,8,Unit 5498 Box 5539 DPO AP 33602,Walker Ltd,0,3585,9.821917808
+Shawn Hughes,52,5647.92,0,5.08,8,"89503 Hurley Wells Suite 603 Port Garrettmouth, MI 00879",Powell-Medina,0,6041,16.55068493
+Lindsay Martin,53,5515.09,0,6.85,8,"69203 Crosby Divide Apt. 878 Parkerview, CO 87064",Villanueva LLC,1,3645,9.98630137
+David Compton,50,11294.45,1,2.17,10,"292 John Course Apt. 691 Avilaburgh, ME 94092-4006",Larsen PLC,0,4465,12.23287671
+Darin Alexander,43,15858.91,1,4.51,8,"82216 Garrison Coves Apt. 482 Heathertown, MS 60762",Anderson Group,0,6258,17.14520548
+Scott Chambers,44,11424.0,1,5.98,10,"9525 Allen Camp Apt. 362 West Dawnmouth, GA 04347","Davis, Cole and Thompson",1,5066,13.87945205
+Seth Lopez,44,11091.21,0,5.9,10,Unit 2311 Box 4695 DPO AA 98374,Hodges LLC,1,6655,18.23287671
+Amanda Williams,37,8614.75,0,5.03,9,"79676 Johnson Villages Apt. 089 Reyesstad, DC 78510",Jones-Fisher,0,5197,14.23835616
+Ruben Thomas,44,8338.05,0,6.57,11,"919 Bennett Gateway Russochester, SC 57606",Cohen-Rodriguez,0,6435,17.63013699
+Dr. Tina Le,53,10338.09,1,5.07,7,"94016 Hill Village Suite 984 New Kristyfort, TN 68508-8351",Steele LLC,0,6750,18.49315068
+Amanda Wade,39,8880.17,0,4.0,8,"869 Kathleen Dam Apt. 113 East Robertshire, SC 50012-1080","Jordan, Beasley and Moore",0,5322,14.58082192
+Craig Garner,45,8988.67,1,4.84,11,"897 Kelley Overpass Suite 349 West Rebekahport, AZ 44793",Abbott-Thompson,1,5339,14.62739726
+Isaiah Noble,44,10526.18,0,7.67,9,"08820 Foster Via Suite 564 Barkerview, ME 82495-3527",Taylor-Bradley,0,5852,16.03287671
+Luis Evans,45,9903.78,1,5.31,9,"9273 Scott Springs Suite 665 Mcintyreland, DC 54306","Coffey, Lopez and Taylor",0,5977,16.37534247
+Brendan Garcia,47,9101.71,0,4.11,6,USS Reed FPO AE 89292-3816,"Arnold, Skinner and Strickland",0,4454,12.20273973
+Jason Santana,39,9408.96,1,3.83,4,"8072 Kathy Harbors Apt. 845 Normanburgh, MA 46572-1532",Gonzalez LLC,0,5113,14.00821918
+Jessica Wells,41,14738.09,1,6.5,8,"57837 Tammy Bridge Apt. 904 Lake Lindsey, NM 53078-4180",Sullivan-Ramsey,0,6322,17.32054795
+Crystal Smith,33,10309.71,1,2.96,7,"893 Carla Trace Suite 132 Lake Aliciaport, AR 87567","Chan, Patterson and Smith",0,4262,11.67671233
+Terry Curtis MD,48,8403.02,0,3.61,11,"080 Jamie Way Cartermouth, MA 05582",Blackburn-Bush,0,3487,9.553424658
+Nicole Richards,52,7170.66,1,4.53,7,"0667 Bennett Forge Ingramchester, VI 46819-7446",Fisher-Hamilton,0,4158,11.39178082
+Amanda Brown,32,12403.6,0,4.99,7,"48681 Jensen Vista South Kevin, ND 80285",Hoffman Ltd,0,6331,17.34520548
+Paul Wilson,54,10216.59,0,2.77,7,"8764 Wilson Plaza New Sharonview, MT 83968","Williams, Mcintyre and Burns",0,6464,17.70958904
+Alan Gray,29,9617.59,0,5.49,8,"9278 Jenna Ways Apt. 628 West Ryan, AZ 06819-5978",Mendoza Inc,0,4605,12.61643836
+Stacy Marshall,42,13081.64,0,4.66,9,"896 Kevin Orchard Apt. 755 West Rogerchester, KY 62941",Daniels LLC,0,4888,13.39178082
+Laura Wright,37,12154.25,1,5.15,6,"9534 Dodson Streets North James, TX 66878","Cunningham, Jackson and Schultz",0,3756,10.29041096
+Darlene Cain,29,12711.15,0,5.74,7,"33852 Susan Pine Apt. 606 Lake Spencer, KY 80977",Velasquez PLC,0,5163,14.14520548
+Lori Jackson,36,12284.58,1,5.7,9,"19131 Robinson Mission Apt. 384 Smithview, AS 99303",Webb PLC,0,3584,9.819178082
+Sarah Hall,45,5200.06,1,6.33,8,"3930 Baker Square North Michaelside, PR 98680",Sanchez-Brown,0,4165,11.4109589
+John Walter,44,14023.22,1,3.49,10,"80309 Davis Estate North Kelseyville, SC 01422-4929","Kennedy, Flores and Morris",0,3728,10.21369863
+Stephanie Martinez,42,12975.35,1,4.47,7,"533 Smith Hills South Antonioview, WA 32566-3457","Nash, Grant and Chen",0,6949,19.03835616
+Nathan Murphy,42,9577.42,0,5.86,11,"34489 Andrew Wells North Charlesport, RI 48537",Deleon Ltd,1,5003,13.70684932
+Dr. Kylie Mccann,37,8397.41,0,5.59,12,"150 Steven Center Port Randallshire, SC 42333-2817",Shepherd LLC,1,6322,17.32054795
+Barry Gallagher,52,6805.48,1,6.05,9,"35333 Carla Keys Robinsonchester, CA 02095",Butler PLC,0,5596,15.33150685
+Heather Thompson,50,9248.87,0,4.56,9,"896 Lewis Wells Martinezstad, MO 12686","Jacobs, Arnold and Schwartz",0,4260,11.67123288
+Carla Howell,44,13743.27,0,7.8,11,"55353 Barker Burg East Willietown, HI 30805","Edwards, Webster and Gross",1,5224,14.31232877
+Jose Kelly,49,9714.47,0,5.7,9,"205 Lewis Ports Suite 146 New Lukehaven, NE 61616","Fisher, Torres and Ramsey",1,3982,10.90958904
+John Richardson,52,10133.36,0,4.6,7,"77435 Christopher Union Apt. 871 New Christophermouth, MA 95513-2675",Martinez Inc,0,4234,11.6
+Erica Flores,38,9624.18,0,5.53,12,"421 Kevin Shoal Grahamport, RI 11504",Carey Ltd,1,6125,16.78082192
+David Murray,46,12873.63,1,5.73,7,"8008 Steven Shore North Richard, PW 07747","Lawson, Lee and Robertson",0,6920,18.95890411
+David Hess,41,5192.38,1,4.86,11,"PSC 1062, Box 1827 APO AA 46087-7414",Johnson-Walker,1,3615,9.904109589
+Brianna White,45,9722.92,1,3.35,8,"087 Kimberly Ridges Thomasbury, MA 73601",Alexander LLC,0,7204,19.7369863
+Kelly Braun,42,9741.19,1,3.85,9,"080 Brewer Ports Suite 299 Erinmouth, TX 28755","Mosley, Tate and Blankenship",0,5768,15.80273973
+Kenneth Sanchez,40,12542.76,1,5.03,8,"832 Rachael Fort Suite 115 Lake Danielville, IL 18568-3278",Kelly Ltd,0,3234,8.860273973
+Heidi Butler,39,14425.74,0,5.91,6,"939 Elizabeth Tunnel Suite 840 Jamestown, MO 38646-5669",Gardner PLC,0,5993,16.41917808
+Samantha Flores,39,11670.73,0,6.45,8,"793 Powell Fort Amandaview, GA 95747-4560",Williams PLC,0,7037,19.27945205
+Pamela Bell,37,8884.39,0,6.16,7,"9249 Bradford Parkways Suite 173 Amandaside, AK 12919-8330",Jacobson PLC,0,3501,9.591780822
+Dakota Williams,41,13190.3,1,7.38,10,"22194 Hernandez Roads Hubbardville, MH 97331-5191","Hughes, Evans and Richardson",1,4765,13.05479452
+Bruce Phillips,45,8771.02,1,6.64,11,Unit 1895 Box 0949 DPO AA 40249,Figueroa-Maynard,1,3777,10.34794521
+Justin Leonard,51,6517.93,1,5.47,10,"49800 Torres Ways Suite 886 West Bradleybury, LA 05945-2648",Robles-Abbott,0,4870,13.34246575
+George Archer,37,8736.06,1,5.51,12,"5645 Henderson Streets Brandystad, CA 92343",Smith Inc,1,3932,10.77260274
+Jermaine Johnson,36,10484.33,1,8.84,10,"4102 Griffin Courts Middletonton, FM 48608","Dunlap, Hughes and Taylor",1,6362,17.43013699
+Marie Bauer,39,9282.33,0,4.52,11,"8923 Nunez Cove Apt. 302 New Allisonmouth, MP 01493",Bell-Kelly,0,6017,16.48493151
+Rebecca Rasmussen,33,7750.54,1,4.57,8,"PSC 2978, Box 1358 APO AP 49912-3876",Rodriguez-Flynn,0,4820,13.20547945
+Bailey Carroll,37,11517.19,1,8.34,11,"3738 Kiara Rue Suite 215 South Connor, VA 29347",Lutz Inc,0,5888,16.13150685
+Thomas Parker,42,12277.9,1,5.1,8,"10575 Jacob Manors Apt. 623 Port Jonathanview, WV 63831-0620",Cook LLC,0,6096,16.70136986
+Curtis Phillips,38,12978.81,0,7.94,7,Unit 6530 Box 3626 DPO AA 16636-7105,Sweeney-Hall,0,5183,14.2
+Beth Barnes,51,9764.39,1,6.03,8,"763 Jillian Vista Suite 240 East Kurt, VI 53651","Allen, Parker and Washington",0,4109,11.25753425
+Joshua Tran,49,9805.7,0,4.86,9,"7774 Gonzalez Camp Suite 326 Lake Nathan, CA 46393-3674",Harris Group,0,5266,14.42739726
+Brandi Bryan,38,9826.29,0,4.93,8,"502 Kenneth Trace Apt. 355 Huntshire, HI 51078","Graham, Wilson and Rios",0,5742,15.73150685
+David Allen,35,10550.87,1,5.72,9,"2900 Daniel Extension South Theodorefurt, OH 44883",Smith PLC,0,5639,15.44931507
+Lisa Fisher,43,11401.42,0,3.63,10,"7234 Amy Forge Suite 123 East Sarah, DC 50257-3728",Davis Inc,0,4054,11.10684932
+Jessica Johnson,36,13472.79,1,4.77,8,"PSC 8132, Box 3379 APO AA 45232-2030",Young and Sons,0,7166,19.63287671
+Amanda Barnett,45,9773.22,1,3.79,10,"205 Campbell Highway Port Wyatt, AK 84887-4000",Lee Ltd,0,5961,16.33150685
+Steven Price,38,11227.39,1,5.71,9,"586 Gregory Gateway Suite 935 Port Deborah, OK 46332",Tran-Morris,0,5291,14.49589041
+Edward Rhodes,46,7876.84,1,6.41,10,"56573 Emily Falls Apt. 917 Simpsontown, VA 11466-4489",Walker and Sons,0,3886,10.64657534
+Henry Cook,45,11486.53,1,5.5,7,"071 Michelle Green New Jasonview, AL 90525-9261","Newton, Shepard and Berg",0,5774,15.81917808
+Laura Smith,45,6681.61,1,5.6,8,"1723 Galloway Groves Apt. 026 Timothystad, PR 36052-9128","West, Gonzales and Shields",0,5583,15.29589041
+Peggy Allison,40,10780.71,1,5.33,9,"913 David Mall Hooperburgh, MT 76387",Nelson-Murray,0,3487,9.553424658
+Michael Patterson,31,9574.89,0,7.34,8,"8392 Heather Camp Mackenziefurt, NE 44919-3028","Anderson, Brown and Montes",0,6089,16.68219178
+Linda Mason,34,13574.25,0,5.2,9,Unit 7583 Box 3011 DPO AP 05481,"Ballard, Underwood and Brown",0,5720,15.67123288
+James Wright,38,10494.82,1,6.81,12,"45408 David Path East Kimberlyshire, HI 54903-6698",Sanders-Pierce,1,3722,10.19726027
+Phillip White,42,8010.76,0,6.71,10,"13120 Daniel Mount Angelabury, WY 30645-4695",Smith Inc,1,4178,11.44657534
+Lisa Rodriguez,49,14124.0,1,3.02,10,"567 Ian Loop Lambertberg, MA 68810-6480","Rocha, Wagner and Chandler",0,3939,10.79178082
+Brittany Smith,45,8595.24,0,6.4,10,"151 Sara Springs Lake Davidside, AK 46384-8806",Patrick-Walker,0,4708,12.89863014
+Edwin Young,49,10226.43,0,6.02,8,"6467 Brett Dam Houstonchester, DE 13162","Graham, Jones and Gonzalez",0,4232,11.59452055
+Kylie Reynolds,28,9090.43,1,5.74,10,"118 Natalie Islands Apt. 040 Lake Elizabeth, CO 60710",Cruz and Sons,0,4121,11.29041096
+Susan Lucero,48,8824.84,1,5.93,7,"043 Anne Radial Ryanside, MN 70005-6155","Carpenter, Tran and Nelson",0,4275,11.71232877
+Andrea Ortiz,40,9521.35,0,5.8,9,"7645 Huff Lights Suite 209 Stephenmouth, GA 01888","Barron, Tapia and Black",0,6103,16.72054795
+Emily Little,35,6683.82,1,7.82,7,"1779 Jessica Glen West Tylerport, VT 62988-2923",Moore PLC,0,3798,10.40547945
+Jessica Hernandez,31,8829.83,1,4.52,8,"6113 Jerome Locks North Trevormouth, GA 25773",Hunt-Whitaker,0,7178,19.66575342
+Teresa Bean,38,12020.62,0,4.41,8,"4962 Christian Squares North Belinda, OK 98156-7957",Garza LLC,0,6802,18.63561644
+Megan Avila,40,12401.58,1,5.75,9,Unit 6546 Box 3116 DPO AE 29548,"Roberts, Edwards and Young",0,4332,11.86849315
+Theresa Martinez,41,6204.86,1,6.08,8,"21267 Nixon Coves Moorestad, NH 93322-8817",Howell-Valdez,0,3426,9.38630137
+Dakota Porter,41,7683.97,1,6.17,7,"1005 Butler Manors Richardland, KS 45645-6252",Nguyen PLC,0,6611,18.11232877
+Jennifer Lynch,40,8066.94,1,7.11,11,"363 Sandra Lodge Suite 144 South Ann, WI 51655-7561",Reed-Martinez,1,7124,19.51780822
+Tony Schneider,43,11197.42,1,3.48,9,"329 Pierce Place Apt. 176 North Tammybury, WV 17594",Harper-Noble,0,5996,16.42739726
+Jennifer Wood,35,9381.12,1,6.78,11,"1493 Phillips Haven Lake William, FM 00995-2870","Clark, Campbell and Armstrong",1,7125,19.52054795
+Kim Adams,30,8677.28,1,7.31,7,"766 Vanessa Villages West Michelle, VA 51730","Wiley, Macdonald and Lewis",0,6926,18.97534247
+Carla Wolfe,48,7232.06,1,4.9,6,"67507 Brittany Prairie Apt. 279 Solisborough, VA 81388-7017",Ross Group,0,5791,15.86575342
+Heather Little,33,4711.89,0,4.97,7,"158 Aaron Station Apt. 788 Millsport, VA 88018",Vaughan Group,0,5849,16.02465753
+Sylvia Sherman,42,11783.81,1,5.27,7,"451 Diaz Trafficway Mckinneymouth, AK 73479-7853",Robinson PLC,0,5481,15.01643836
+Amy Garcia,42,6406.38,0,3.0,9,"12223 Sean Valley Suite 960 Johnland, IA 33208",Barker Ltd,0,6778,18.56986301
+Wendy Moore,41,14722.35,0,6.98,6,"8202 Jade Unions Suite 557 South Wesley, MS 12025",Walker-Harris,0,5238,14.35068493
+Timothy Mcdonald,52,11093.87,0,4.38,5,"6685 Marie Unions Suite 385 West Kevinfort, MS 77092-9463",Smith-Hawkins,0,3285,9.0
+Phillip Spears,52,14838.84,0,5.12,8,"30813 Ponce Street Apt. 308 Nashville, MN 56455-2134",Welch-Houston,0,5672,15.53972603
+Jessica Howard,46,9171.56,1,5.02,8,"8486 Brandon Fall Apt. 024 Matthewberg, SC 32892-2661",Mullins Ltd,0,5074,13.90136986
+Jennifer Patterson,46,7026.18,0,6.3,8,"01546 Jared Key Justinview, OR 04118-6027","Carlson, King and Murray",0,4989,13.66849315
+Elizabeth Chandler,43,13116.73,0,3.57,9,USNS Garcia FPO AA 23264-4875,Morris Inc,0,7107,19.47123288
+Brenda Hall,37,11628.1,1,6.83,10,"1877 Tara Streets West Sarah, MN 39500",Rosales Inc,1,5699,15.61369863
+Charles Doyle,35,8190.27,0,6.28,7,Unit 1897 Box 1607 DPO AE 86804,Smith-Carroll,0,4953,13.56986301
+Michael Knox,36,7342.14,0,5.51,8,"0115 Carter Camp Suite 403 New Andreashire, OK 92778",Scott and Sons,0,3643,9.980821918
+Mary Davis,36,12495.15,0,4.86,9,"5304 Richards Run Apt. 960 Lake Emilyville, VA 21428","Jordan, Guerrero and Hoffman",0,3400,9.315068493
+Shawn Ramirez,42,10527.52,1,8.42,8,"7873 Trevino Tunnel Angelamouth, AZ 84280","Gilbert, Bennett and Lindsey",0,6448,17.66575342
+Stacey Harding,39,11008.0,0,4.42,8,"454 Sara Ways New Brandistad, AL 82361",Robinson-Koch,0,6491,17.78356164
+Kenneth Johns,46,7730.53,1,5.3,8,"226 Riley Neck Suite 180 Kristopherbury, LA 76071",Campbell-Moore,0,6178,16.9260274
+Mrs. Ashley Guerra,34,10466.56,0,5.34,7,"3314 Lisa Row Suite 484 Port Stephanieview, KY 15941-8359",Garza PLC,0,3248,8.898630137
+Joshua Turner,32,11715.72,0,4.73,9,"8092 Travis Forge Suite 409 New Glenn, NH 92763",Neal Inc,0,5740,15.7260274
+Rachel Cherry,52,9782.83,0,3.96,7,"3479 Stewart Way Sandersside, ID 69317-8759","Bishop, Tran and Pope",0,4913,13.46027397
+Ryan Weaver,39,10110.4,1,5.78,13,"8306 Nicole Lane Moranmouth, PR 36299","Keith, Richardson and Thomas",1,6046,16.56438356
+Aaron Meyer,45,9598.03,0,5.0,7,"35821 Bailey Skyway Alexisstad, NH 81472","Steele, Bates and Lane",0,5553,15.21369863
+Jonathan Jones,35,7361.92,1,4.97,9,USNS Ward FPO AP 80938,French and Sons,0,4219,11.55890411
+Whitney Beasley,42,12989.06,0,5.0,10,"PSC 3448, Box 5424 APO AE 92778-0504",Knight Inc,0,5676,15.55068493
+David Montes,45,7351.38,0,5.76,11,"666 Julie Ports Apt. 094 South Johntown, MO 10168-2804",Watson-Hall,1,3279,8.983561644
+David Moore,40,7380.48,1,6.45,7,Unit 8071 Box 5003 DPO AE 63421-4620,"Harris, Carter and Brown",0,6599,18.07945205
+Jennifer Hernandez,39,11159.46,0,3.95,11,"1526 Jessica Corner Suite 592 Lindsayshire, OH 56989-0550","Howe, Carpenter and Washington",0,5516,15.11232877
+Megan Flynn,48,13298.38,0,2.99,8,"86354 Brenda Manor Port Stevenmouth, NC 39915","Smith, Shelton and Williams",0,3584,9.819178082
+Wanda Hess,34,7818.13,0,6.11,8,"3334 Alvarez Streets Apt. 358 Joyceton, MH 42340-8249",Mccarty-Stevens,0,7151,19.59178082
+Mark Choi,34,11687.29,0,4.54,7,"688 Tiffany Fork Wallacemouth, ND 74929-3917",Estrada-Golden,0,4312,11.81369863
+David Hansen,29,11274.46,1,4.43,8,"742 Ortiz Street Apt. 568 Robertland, AS 94732-7050","Crawford, Scott and Smith",0,4200,11.50684932
+Tina King,40,8625.96,1,6.27,13,"80203 Brandon Hill Apt. 353 New Luisport, VA 65076",Franco-Jones,1,6262,17.15616438
+Cristian Sanchez,44,10157.21,0,6.14,7,"78444 Carla Ports Suite 763 Savagechester, IL 62536",Thornton and Sons,0,7081,19.4
+April Freeman,41,9923.79,1,4.75,13,"16914 Oconnell Forge Apt. 477 Atkinsonmouth, MD 32666","Larson, Ross and Ward",1,5146,14.09863014
+Jordan Owens,45,9459.52,0,5.72,9,"018 Kristy Mountain Lindseymouth, LA 51400",Reyes PLC,1,3714,10.17534247
+Richard Underwood,45,5347.74,1,5.62,10,"366 Jeremy Bypass North Kristin, NE 62364-9040",Gamble Ltd,0,4081,11.18082192
+Destiny Morales,40,8815.24,0,5.63,9,"108 Oscar Rapids Port Vanessa, KY 23348-6290","Martin, Flores and Graham",0,4701,12.87945205
+Michael White,32,7896.65,0,7.12,8,"48465 Susan Summit Suite 561 Hawkinston, WY 60818",Hawkins-Mckay,0,3634,9.956164384
+Cameron Williams,42,11066.8,0,7.22,8,"10265 Elizabeth Mission Barkerburgh, AK 89518",Harvey LLC,1,4413,12.09041096
+Jason West,45,13122.89,0,5.84,6,"6239 Timothy Overpass Carmenhaven, FM 05708-0772",Santiago-Waller,0,3466,9.495890411
+Kathy Robertson,37,11430.75,0,5.99,10,"7260 Boyd Shoal Thomasshire, MI 49243",Graham LLC,0,3922,10.74520548
+Jessica Morales,49,11227.48,0,5.1,9,"1384 Wendy Ferry West Ryanburgh, ID 88650",Barrera-Hamilton,0,5158,14.13150685
+Becky Cardenas,51,13762.79,0,7.52,9,"9103 David Drives Wilsonport, PA 79287",Lewis LLC,0,6958,19.0630137
+Sara Campbell,47,6398.91,1,5.0,8,"931 Soto Bridge Apt. 205 Michelleland, NM 64707-3332",Conner LLC,0,4607,12.62191781
+Devin Wilson,46,11222.48,0,4.92,9,"97426 Carrie Stravenue East Cassandrafort, WV 23196",Cooke Ltd,1,5336,14.61917808
+Beverly Perry,38,12893.47,1,5.69,5,"3145 Cruz Mill North Deborahstad, AR 02085",Mathis Ltd,0,4696,12.86575342
+Willie George II,32,9036.27,0,7.14,11,Unit 5118 Box 3795 DPO AA 27599,"Murphy, Davis and Zimmerman",0,5571,15.2630137
+Jennifer Carrillo,35,12871.79,0,4.64,12,"659 Robertson Lake Lake Peggy, CT 28993",Ingram-Swanson,1,7128,19.52876712
+Robert Huff,36,8948.86,0,7.37,10,"36802 Wallace Parkways Jacquelineland, IL 81451","Carlson, Guerra and Daniel",0,5412,14.82739726
+Alex Banks,36,8918.52,0,3.62,8,"2109 Moore Lights North Heatherberg, NY 99942",Jones-Meyers,0,3297,9.032876712
+Tami Smith,53,9655.25,0,4.44,10,"30920 Bell Passage Suite 036 Annafort, PR 57518-0173",Neal and Sons,0,6920,18.95890411
+Michelle Hill,42,10827.96,1,4.2,10,"45946 Day Springs Mendozastad, NJ 46404","Pierce, Peterson and Maldonado",1,6166,16.89315068
+Steven Blankenship,39,9848.4,1,6.73,10,"2165 Williams Vista Apt. 849 South Colleen, GU 38418-9285",Baker-Rios,0,5299,14.51780822
+Teresa Garcia,46,11343.33,1,3.69,8,"2374 Jackson Walks Larryberg, PW 89438-7588",Ibarra and Sons,0,4757,13.03287671
+Timothy Henry,42,6081.5,0,3.73,8,"73765 Crystal Terrace Apt. 641 Ramirezfort, GU 82626-0948","Norris, Chavez and Martinez",0,5273,14.44657534
+Samantha Munoz,48,8514.24,0,4.61,9,"68861 Clarke Trail Apt. 668 Bakerchester, OK 24227",Garza Inc,0,6582,18.03287671
+Hailey Sanchez,41,14429.41,1,5.51,11,"78018 Ariana Crest Suite 467 North Tamara, IA 84527",Evans-Wagner,1,6575,18.01369863
+Patricia Deleon,36,11082.13,0,4.84,9,"6857 Sean Heights New Caitlin, OR 57302",Cannon-Blevins,0,4924,13.49041096
+Derek Martinez,40,11553.65,1,4.43,6,"3004 Nash Freeway North Craigville, CT 24488",Kramer PLC,0,5145,14.09589041
+Kristen Bishop,39,9303.36,0,4.19,10,"91214 Samuel Hill Apt. 375 New Josephfurt, PA 94380",Underwood-Alvarado,0,4635,12.69863014
+Amber Evans,37,10348.37,1,7.65,6,"1753 John Lights Suite 716 New Bradleyberg, TN 82631-5891",Weiss-Kelly,0,7102,19.45753425
+James Velazquez,38,7097.52,1,4.68,6,"91449 Warren Land Hallberg, SD 39520-2416","Williams, Wilcox and Mitchell",0,5893,16.14520548
+Bradley Washington,46,9306.05,0,5.35,7,"149 Paula Divide Vazquezfurt, MN 57597-1890",Smith and Sons,0,3558,9.747945205
+Gerald Mullins,42,8558.52,0,5.36,7,"10282 Megan Island Port Carla, FM 85303-6406",Hamilton PLC,0,5960,16.32876712
+George Chavez,43,7178.92,1,5.32,8,"63837 Jessica Valleys Apt. 645 East Jasmine, WV 26260-6871","Rodriguez, Moore and Cunningham",0,6498,17.80273973
+Robert Adams,38,13366.66,1,5.64,7,"675 David Bypass Suite 331 West Andrea, VA 63193",Powers Ltd,0,6319,17.31232877
+Deborah Howell,42,10583.76,0,6.51,9,"9609 Harper Dale New Danieltown, AR 80238-4616",Ortiz Ltd,0,6982,19.12876712
+Kenneth James,41,15516.52,0,3.53,10,Unit 7222 Box 4339 DPO AP 13281,Wright Group,0,3553,9.734246575
+David Kennedy,45,11170.06,1,7.76,10,"56990 Laurie Gardens Suite 145 West Tara, OH 24389",Williams-Hoffman,1,5359,14.68219178
+Julie Mitchell,45,9034.21,0,6.89,9,"8195 Alan Junctions Lake Angela, SC 48151-1612",Jenkins-Johnson,0,5215,14.28767123
+Justin Campos,53,3263.0,1,2.77,9,"3483 Davis Viaduct Guzmanmouth, RI 60858",Hall-Butler,0,4339,11.88767123
+Chelsea Marsh,41,9552.57,0,3.81,8,"854 James Ranch Smithfort, WA 12954",Wright-Olson,0,3889,10.65479452
+Matthew Dixon,38,10522.6,1,5.46,10,"498 Oliver Station Suite 474 Lake Traceyberg, NV 37689-1762",Mata LLC,0,6486,17.76986301
+Lisa Burton,39,9353.38,0,4.06,7,Unit 9800 Box 2878 DPO AA 75157,Smith-Alexander,0,4255,11.65753425
+Samuel Castillo,47,10584.71,0,6.05,8,"63139 Kristin Locks Suite 522 Lambton, WI 60723-5177",Jimenez-Thompson,0,7108,19.4739726
+Joseph Williams,39,9315.6,1,5.02,10,"27252 Olivia Burgs Rivasmouth, MN 80121-6348",Davis Group,0,5483,15.02191781
+Brandon Ballard,43,9541.45,0,6.05,8,"97254 Ward Stravenue North Melanie, DE 04764",Graham-Allen,0,6211,17.01643836
+Jeffrey Glenn,50,10199.44,0,5.79,9,"6431 Caldwell Spring Port Gregorymouth, VI 76545-9829",Medina-Dominguez,1,4737,12.97808219
+Doris Zimmerman,40,11575.55,1,5.22,5,"3536 Rivera Springs Suite 771 New Marcusville, HI 22211-1439",Mitchell-Adams,0,3855,10.56164384
+Daniel Bartlett,45,6749.49,0,5.88,14,"353 Gregory Spur Mariaburgh, KY 66125",Owens Group,1,6980,19.12328767
+Jeremy Garcia,31,10182.6,1,3.77,8,"0414 Ellis Creek Apt. 971 Gailberg, WV 99255-4310",King LLC,0,4728,12.95342466
+Linda Hubbard,40,12295.95,1,5.69,11,"8983 Benjamin Run South Kelseytown, AZ 03915",Vincent Group,0,5742,15.73150685
+Eric Castro,38,10770.82,0,4.99,10,"80338 Scott Trail New Sandraview, WV 30882",Campbell-Willis,0,3389,9.284931507
+Chelsea Ward,43,12104.25,0,5.86,7,"5279 Grace Mountain Loriland, IL 83900","Hatfield, Johnson and George",1,5846,16.01643836
+Douglas Acosta,40,8801.13,0,7.52,6,"81459 Sarah Brook Suite 370 Lake Michael, MA 20035-7310","Clayton, Ferrell and Gaines",0,3412,9.347945205
+Lisa Reid,41,11623.42,1,4.18,9,"499 Joshua Ramp Blankenshipmouth, AL 61436",Acosta PLC,0,5752,15.75890411
+Daniel Todd,37,9772.95,1,3.81,8,"7960 Ryan Circles Wilcoxhaven, ME 98912",Vega-Moss,0,4485,12.28767123
+Michael Anderson,40,11873.76,1,6.5,8,"92927 Chavez Fork Brownhaven, WV 20848-9320","Matthews, Burns and Miller",0,5152,14.11506849
+Cynthia Wood,49,12681.35,0,3.68,5,"589 Mary Vista Lake Craig, CO 88641","Washington, Mcdaniel and Lambert",0,4146,11.35890411
+Jeffery Ferguson,32,12547.91,0,7.78,10,"1599 Rush Crescent Apt. 982 Bowmanchester, TX 33118-6129",Watts Ltd,0,5029,13.77808219
+Lisa Harmon,31,11743.24,0,5.3,6,"2190 Fox Mountains North Jennifer, WV 75027-6097",Le LLC,0,5594,15.3260274
+Ashley Smith,29,5900.78,1,5.56,8,"663 White Tunnel Suite 995 Port Joseph, PR 93959-2444","Jones, Reyes and Cross",0,6585,18.04109589
+Donald Barrett,51,10323.07,1,7.03,9,"107 Melissa Manors Suite 419 East Teresashire, ME 40421-3419",Zhang-Brown,0,4276,11.71506849
+Ann Johnson,42,9091.99,0,5.85,6,"2091 Sims Ranch Lauraborough, KS 59292-0985",Walker Ltd,0,4204,11.51780822
+Yvette Perry,41,8560.76,1,3.99,12,"83457 Davis Flats Morachester, GU 52752",Moore and Sons,1,3795,10.39726027
+Mary Aguilar,50,6244.75,0,4.64,11,Unit 6345 Box 0137 DPO AP 41134-6292,Lee-Aguilar,1,3573,9.789041096
+Kara Barnett,48,13597.5,0,6.45,8,"5248 Cameron Ridges Suite 289 East Jeffreyport, MP 00728",Roberson Group,0,4532,12.41643836
+Brittany Jackson,50,12682.9,0,4.58,10,"082 Roth Island Daniellefurt, DE 69027-7185",Mcdonald-Cooper,1,6958,19.0630137
+Cassandra Proctor,49,11321.2,0,4.89,10,"1780 Sherry Circle Ruizbury, WI 73815-9062","Smith, Moran and Gonzales",0,7146,19.57808219
+Megan Edwards,30,13473.35,0,3.84,10,USNS Hill FPO AA 50331,Sanchez LLC,0,5442,14.90958904
+Heather Hickman,31,11297.57,1,6.23,10,"7259 Brown Street Apt. 385 Monicaport, GU 05916-8374",Moore LLC,1,3848,10.54246575
+Brandon Compton,44,8274.32,0,5.7,8,"202 Richard Extensions Apt. 994 Pamelachester, IL 73985-9604",Sanchez-Cardenas,0,3357,9.197260274
+Dalton Sexton,46,10406.58,0,7.24,11,"91864 Tommy Manor Suite 933 East Tyrone, MN 86821","Hall, Taylor and Charles",0,3627,9.936986301
+Nathaniel Sanchez,41,8502.52,0,6.0,10,"58383 Clark Bridge Suite 540 East Jordan, IL 77693","Gutierrez, Gray and Morris",0,6555,17.95890411
+Timothy Jacobs,40,11764.35,1,5.54,9,"835 Potter Field Apt. 413 Port Kristina, IL 58467",Lawson-Jones,0,6953,19.04931507
+Kathy Curry,46,8046.4,1,5.69,8,"9569 Caldwell Crescent Tanyaborough, RI 30637","Berry, Orr and Cabrera",1,3979,10.90136986
+Jonathan Ali,55,11555.42,0,4.86,10,Unit 7484 Box 5607 DPO AP 65812,"Osborne, Bailey and Lam",0,6911,18.93424658
+Christina Farmer,44,9446.84,0,4.59,10,"95806 Fuller Crossroad Suite 269 Lake Denise, VA 86649",Gutierrez-Doyle,0,6150,16.84931507
+Caitlin Johnston,28,11245.38,0,6.72,8,"42425 John Estates Lake Jonathanshire, NJ 46554",Yang Ltd,0,3216,8.810958904
+Stefanie Whitaker,35,7814.68,1,5.99,9,"7967 Waters Way Suite 678 New Ericport, HI 48528",King-Frye,0,4416,12.09863014
+Charles Mcgrath,42,6623.97,0,5.4,8,"324 Krista Springs South Antoniohaven, ME 39849",Adams-Gibbs,0,3614,9.901369863
+Erin Rivera,37,8198.06,1,5.04,12,"34727 Randy Prairie Apt. 275 South Pamelashire, AS 63214-4216","Wilkins, White and Martin",1,3249,8.901369863
+William Haney,56,12502.81,0,5.47,8,"143 Andrea Flat Lake Michael, ID 33149","Powell, Erickson and Rush",0,6625,18.15068493
+Michael Grant,37,13717.41,1,6.5,7,"2978 Luke Cape Tracyfort, NJ 87595-8510","Flores, Davis and Duncan",0,4200,11.50684932
+Janet Hayden,34,12813.91,0,2.41,7,"118 Linda Street Suite 025 Hunterberg, WA 50583","Bishop, Edwards and Webb",0,7194,19.70958904
+Jose Rowland,36,12252.57,0,5.13,8,"186 Macdonald Causeway Woodstown, KY 52059-9294","Ross, Martinez and Dawson",0,4247,11.63561644
+Hector Anderson,39,10510.95,0,2.87,9,"321 Perez Village Ericaview, GU 17997",Rodriguez Inc,0,5937,16.26575342
+Kevin Powell,43,16955.76,0,7.04,8,"33165 Joshua Streets Suite 299 Josephchester, ID 54756",Carroll Ltd,0,6529,17.88767123
+Robert Sanders,29,9378.24,0,4.93,8,"8199 Christopher Tunnel Suite 537 Warnerside, IN 29023-3624","White, Jones and Nelson",0,3706,10.15342466
+Anthony Hall,46,11537.69,1,6.37,7,"0910 Bell Mount West Lindseyview, MS 35802",Kelly Group,0,5362,14.69041096
+Patrick Campos,40,10290.14,0,4.6,10,"53895 Michael Ways Port Michael, FM 10805","Fernandez, Rodgers and Miller",0,4359,11.94246575
+Katherine Carpenter,43,11226.88,0,8.08,12,Unit 4948 Box 4814 DPO AP 42669,"Morgan, Phillips and Harrell",1,6917,18.95068493
+Samantha Fisher,38,14693.45,1,7.01,10,"961 Wright Plains Kimberlyborough, AL 59809","Morris, Owens and Sullivan",1,5079,13.91506849
+Brittany Green,41,11971.75,1,5.38,7,"1241 Wiley Motorway Prattchester, TN 32961-5246","Smith, Stein and Mueller",0,5341,14.63287671
+Cynthia Nguyen,41,10054.6,1,4.93,6,"PSC 5666, Box 1288 APO AE 26505",Sullivan-Weaver,0,3806,10.42739726
+Wendy Key,60,9621.04,1,7.65,8,"98190 Gonzalez Drives Apt. 592 Lake Oliviachester, VT 54602-1656","Taylor, Johnson and George",0,4590,12.57534247
+Manuel Williams,36,5695.21,0,4.1,7,"880 Teresa Harbors New Deborah, PA 97964-1536",Jackson Ltd,0,7086,19.41369863
+Russell Marks,38,9087.9,0,2.7,10,"310 Taylor Walks Apt. 649 Lake Shane, MD 23982",Mcknight and Sons,0,3884,10.64109589
+Nicholas Levy,51,11602.11,1,5.3,10,"668 Walker Trace Apt. 580 Samanthaside, FL 56884",Pruitt-Thompson,1,4924,13.49041096
+Yolanda Jackson,53,8122.34,0,3.51,9,"7248 Wheeler Forks South Wendyport, KY 21877-0885",Smith Group,0,5905,16.17808219
+Stephen Jenkins,30,12788.37,0,4.31,10,USNV Perry FPO AE 07826-0914,Everett-Taylor,0,5881,16.11232877
+Eric Smith,37,11416.56,0,6.06,6,"166 Julie Vista Apt. 132 Lake Sarahborough, HI 29875",Thomas-Curtis,0,7119,19.50410959
+Lisa Munoz,39,5846.65,1,6.65,9,"504 Knight Lodge Apt. 985 Annastad, NV 86484",Anderson Group,0,6760,18.52054795
+Melissa Coleman,29,13255.05,1,4.89,8,"9334 Colleen Passage Apt. 344 Michelleberg, MD 31481","Gonzalez, Abbott and Lane",0,3508,9.610958904
+Robert Rowe,48,7737.57,1,4.19,9,"16913 Robyn Overpass Apt. 119 Roweberg, MO 99456",Woods-Durham,0,5966,16.34520548
+Bradley Chambers,37,8818.03,1,2.89,9,"PSC 6159, Box 4526 APO AA 00585",Wilson LLC,0,4165,11.4109589
+Brittany Walker,34,9779.12,0,5.89,9,"2835 Laura Cape West Sean, PR 08293",Trevino LLC,0,5841,16.00273973
+Theresa Ford,40,9133.36,0,4.21,7,"9885 Mills Dale Suite 830 West Wendyton, WA 46448",Thornton Inc,0,3905,10.69863014
+John Nixon,48,5622.5,0,6.05,7,"7186 Justin Locks Apt. 232 Stevenmouth, CT 17609-9525",French-Miller,0,4828,13.22739726
+Amanda Roberts,43,8601.01,0,5.65,12,"PSC 9561, Box 4071 APO AA 92200-5783",Evans LLC,1,6812,18.6630137
+Brendan Higgins,34,13976.64,0,5.16,8,"10155 Alison Tunnel Suite 682 Gonzalesside, GA 06335",Ballard-Allen,0,5393,14.77534247
+Jason Taylor,46,5570.45,0,2.23,7,"693 Kevin Groves Apt. 158 Debramouth, NV 73809","Moore, Nichols and Miller",0,4899,13.42191781
+Trevor Burns,27,8628.8,1,5.3,7,"2786 Collins Loaf Susanchester, CT 84620-3615",King LLC,0,3458,9.473972603
+William Taylor,44,9723.71,0,4.34,9,"499 Contreras Estates Suite 640 Tylertown, NY 97261",Stewart Inc,0,4839,13.25753425
+Doris Wilkins,45,8213.41,1,7.35,11,"28216 Wright Mount Apt. 356 Alichester, DE 40999-2369","Andrews, Adams and Davis",1,6966,19.08493151
+Roy Case,40,7656.02,1,5.62,9,"PSC 1326, Box 7408 APO AA 41399-9709","Jennings, Gates and Villarreal",0,5003,13.70684932
+Patricia Elliott,36,9793.42,0,5.98,9,"9072 Martinez Squares Suite 404 New Emilystad, NH 26441-4895",Ortiz Ltd,1,6516,17.85205479
+Jessica Leon,49,8523.04,1,4.15,5,"PSC 3040, Box 9946 APO AP 11064-1547",Williams-Moreno,0,4044,11.07945205
+Randy Hill,40,8610.43,1,5.08,7,"9446 Gregory Mountain New Elizabethberg, AL 36341",Johnston Group,0,4111,11.2630137
+Andrew Young,30,6744.87,0,5.14,9,"30316 Melissa Hills Apt. 368 Cynthiaborough, MN 06736",Morris LLC,0,4190,11.47945205
+Terry Kelley,37,9788.78,0,5.24,7,USCGC Lee FPO AE 62096-3283,Long-Williams,0,4598,12.59726027
+Carlos Miller,47,9004.44,0,3.79,8,"506 Arnold Greens Apt. 335 South Kyleton, DC 78683",Weaver Inc,0,3858,10.56986301
+Regina Kirby,41,10921.54,0,5.07,3,"310 Amy Underpass Suite 089 Lake Kevin, DC 23138-4553",Schaefer-Berry,0,3678,10.07671233
+Christopher Clark,50,8929.88,0,5.63,7,"69666 Christian Forges Lake Noah, IL 14397",Thompson-Mcdonald,0,4907,13.44383562
+Todd Harris,41,10017.82,0,6.0,8,"28501 Shawn Village Apt. 894 New Jasonhaven, WY 35010-3731","Henry, Warren and Lyons",0,4766,13.05753425
+Danielle Kirk,35,12403.81,0,4.42,11,"20117 Johnson Ports Apt. 914 Jenniferfort, DC 40595",Reeves-Curtis,1,6635,18.17808219
+Leslie Lopez,50,10358.08,0,5.41,8,"7364 Jessica Way New Jeremyside, ND 50029",Copeland Inc,0,4078,11.17260274
+Darren Brown,49,11584.59,1,4.84,6,"080 Amber Village Apt. 472 Schroederbury, AZ 32357",Hall PLC,0,5602,15.34794521
+Tammy Pope,45,9576.07,1,7.01,8,"9490 Kathryn Tunnel Suite 480 Shaneland, GA 26165-9694","Hays, Henson and Shelton",0,6689,18.3260274
+Amy Baldwin,41,13743.42,0,3.92,9,"596 Erica Route Apt. 258 New Janice, IN 57273",Morgan-Garcia,0,5811,15.92054795
+Kelly Terry,45,3689.95,1,5.01,11,"3798 Johnson Gardens Hughesside, PR 65467","Ellis, Johnston and Sullivan",0,4008,10.98082192
+Thomas Sawyer,48,10367.08,1,6.45,12,"8113 Rodriguez Court Sheribury, SC 88474","Lopez, Kelly and Armstrong",1,6201,16.9890411
+Kevin Hardy,43,6411.25,0,2.82,7,"3070 Matthew Stream Suite 892 Mendozahaven, UT 47622",Rice PLC,0,4069,11.14794521
+Betty Bowers,43,12078.39,1,6.06,6,"79062 Henson Expressway Williamsview, PR 54326-7935",Davis Ltd,0,3985,10.91780822
+Patricia Mckinney,34,9270.9,0,6.19,7,"04146 Ronnie Mission Suite 310 Nicoleshire, CT 39413-3387","Lewis, Green and Garcia",0,6727,18.43013699
+David Anderson,39,11680.91,1,6.35,7,"63410 Mark Rapids North Christopherbury, NV 91856-5125",Smith LLC,0,6296,17.24931507
+William Krause,42,11225.96,0,5.89,7,USNV Perry FPO AP 32236-2293,"Hall, Hernandez and Palmer",0,4503,12.3369863
+Teresa Reyes,35,10999.05,0,4.76,10,"831 Heidi Stream Apt. 991 West Taylorstad, ID 48825-5453","Mendez, Harris and Gordon",0,6077,16.64931507
+Melanie Bender,48,13189.35,0,3.25,7,"007 Shaw Trafficway Patrickstad, PA 29094-0827",Richardson-Keller,0,7194,19.70958904
+David Grant,45,13896.99,0,4.26,8,"2974 Melvin Fords Suite 760 East Jacob, PR 90451-9722","Bryan, Small and Meyer",0,5800,15.89041096
+Colleen Morgan,46,11832.86,1,6.01,8,"85111 Sims Tunnel New Davidton, NV 81446-6413","Macias, Mcpherson and Rowe",0,6493,17.7890411
+Hannah Best,51,5830.99,0,6.93,6,"PSC 5882, Box 7573 APO AA 41758-4009",Cantrell-Paul,0,5121,14.03013699
+Jose Gutierrez,51,7985.76,1,3.48,8,"481 Andrews Freeway Apt. 222 Lake Alyssaburgh, TN 57832-1720","Smith, Phillips and Smith",0,7002,19.18356164
+Charles Schultz,35,13035.91,1,5.51,6,"PSC 1774, Box 1074 APO AA 11178-4877",Vargas and Sons,0,3659,10.02465753
+Billy Garner,46,10050.61,0,4.99,7,"68569 Sharon Centers Apt. 331 West Ryanport, FM 66389-2936",Brooks Inc,0,5806,15.90684932
+Nicholas Porter,44,8841.3,1,6.08,7,Unit 8567 Box 8741 DPO AA 63221,Thompson-Savage,0,6446,17.66027397
+Christina Lewis,32,13630.93,0,4.38,10,"273 Alexander Burg Suite 754 New Alexandrachester, DE 41261-1457","Thompson, Shelton and Pena",0,4287,11.74520548
+Monica Downs,34,13460.92,1,3.67,7,"53283 Collins Walk Suite 363 South Shawnfort, MS 76289",Green PLC,0,6702,18.36164384
+Seth Griffin,44,12328.03,1,4.6,9,"9436 Warner Mill Suite 265 Port Kenneth, OH 00175-5756",Williams PLC,0,6971,19.09863014
+Heather Daniel,36,11274.98,0,4.12,10,"25793 Phillips Cliff Travisview, WV 48402-6882","Martin, Dickerson and Roberson",0,3841,10.52328767
+Juan Simmons PhD,47,10313.06,0,5.44,8,"496 Watts Roads East Alejandro, NC 70921-5585",Martinez PLC,0,5439,14.90136986
+Jessica Hudson,43,8914.46,0,6.49,7,"7255 Weber Port Davischester, ND 95345-7872","Smith, Marshall and Conway",0,6369,17.44931507
+Mr. Jerome Dawson,36,6330.43,1,5.43,7,"675 Jones Viaduct Samanthastad, MT 88716-7510",Oconnell LLC,1,5515,15.10958904
+Kimberly Nichols,38,7320.49,0,1.58,10,"4920 Byrd Ford Danielbury, VI 04457",King-Rodriguez,0,6465,17.71232877
+Kenneth Fuller,34,6131.92,0,4.17,9,"12801 Mcdowell Meadows Suite 614 Port Susanshire, OH 89980","Campbell, Williams and Mccarty",0,4611,12.63287671
+Mrs. Melinda Davila,51,10978.16,1,6.95,11,"5843 Byrd Corner Monicaport, SC 44357",Perry and Sons,1,4433,12.14520548
+Abigail Gonzalez,55,8243.28,0,3.54,6,"325 Lawrence Crossing Suite 269 South Josephhaven, OK 53193-5178",Nelson PLC,0,4280,11.7260274
+Michael Brown,47,9365.92,1,4.37,5,"4972 Michael Village Suite 788 West Rachelstad, NH 04946-6243","Smith, Diaz and Warren",0,4493,12.30958904
+Trevor Henderson,47,9303.43,0,5.5,8,USCGC Bailey FPO AA 06202-5064,Johnson-Rodriguez,0,5646,15.46849315
+Travis Ellis,46,12200.31,0,6.62,10,"730 Doris Drive Suite 569 Port Adam, KY 42352",Ramirez-Mendoza,1,5458,14.95342466
+Marcus Garza,46,12772.72,1,6.46,9,"06806 Lyons Drive Apt. 864 Port Michaelview, MH 56506","Holland, Jones and Schmidt",1,5566,15.24931507
+Connie Golden,39,10268.87,1,3.68,6,"3324 Gomez Knolls Suite 591 Farmerchester, LA 37647",Brown-Wagner,0,5884,16.12054795
+Christopher Daniels,34,6461.86,1,4.61,8,"88563 Jeffery Manor North Mathew, OK 19970-2973",Schultz-Newman,0,6193,16.96712329
+Timothy Brown,45,11187.93,1,4.95,9,"7800 Riley Square Apt. 303 Jacquelineberg, HI 08954-7689","Roberts, Delgado and Burch",0,3654,10.0109589
+Richard Farmer,44,8588.46,1,7.77,8,"115 Courtney Springs Suite 396 Jenniferland, IL 43853-4718","Schroeder, Hines and Thompson",0,4893,13.40547945
+Teresa Higgins,41,14216.37,1,1.81,8,"34494 Luke Gateway Apt. 508 East Jason, WV 91110",Martin PLC,0,4401,12.05753425
+Denise Watkins,47,9451.03,0,5.11,10,"PSC 9819, Box 2842 APO AE 04352-2576",Price-Webb,0,7032,19.26575342
+Ashlee Carr,43,14062.6,1,5.46,11,"3725 Caroline Stravenue South Christineview, MA 82059",Lopez PLC,1,5114,14.0109589
+Andrew Hester,48,11555.21,1,4.45,8,"614 Wilson Extensions New Richardshire, AK 59247",Woodward-Bruce,0,6586,18.04383562
+Heidi Munoz,38,11887.39,0,5.83,12,USCGC Mason FPO AA 96632-5067,Mckinney-Rogers,1,5827,15.96438356
+Eugene Rowe,50,12941.12,1,5.51,11,"45548 Henderson Islands Bakerside, WV 92882-7688",Powell-Parker,0,3751,10.27671233
+David Moran,37,10147.22,0,6.63,8,"278 Barbara Divide Suite 780 North Elizabeth, SC 44587-8722","Harris, Mcdonald and Johnson",0,4107,11.25205479
+William Newman,35,13680.25,1,5.79,9,"3785 Duran Lodge Port Nicholashaven, MH 08892-1815",Williams-Charles,0,5105,13.98630137
+Mr. Joseph Garcia,32,11540.86,0,3.0,7,"3028 Robles Road South Megan, CT 13834-0339","Zuniga, Clark and Shaffer",0,6117,16.75890411
+Molly Young,46,12849.1,0,4.97,8,"54656 Grant Junctions Suite 070 New Toni, NM 42346","Silva, Wolfe and Ross",0,4074,11.16164384
+Stephen Reed,40,12043.27,1,5.04,7,"486 Washington Fields Josephhaven, VI 31007",Todd LLC,0,4610,12.63013699
+Richard Gonzalez,49,7904.67,0,5.58,6,"PSC 2039, Box 7808 APO AP 35117",Lee and Sons,0,6172,16.90958904
+Amy Riddle,45,8389.84,1,6.81,5,"4964 Page Estate East Richardmouth, OK 43652",Parker PLC,0,5885,16.12328767
+John Gonzales,42,11756.06,0,4.88,8,"3880 Denise Curve South Christopher, NC 79432","Martin, White and Hernandez",0,4078,11.17260274
+Justin Roman PhD,34,5447.16,1,4.13,9,"489 Daniel Way Suite 895 West Yeseniamouth, ME 71475","Horton, Byrd and Hernandez",0,4276,11.71506849
+Tabitha Love,37,13498.28,1,7.06,9,"8308 Rhodes Crest Apt. 745 Beckyfurt, KS 20974-1928",Stein PLC,0,6520,17.8630137
+Dustin Dodson,48,7761.2,0,7.02,9,USNV Villanueva FPO AE 89160-6979,"Serrano, Moss and Bass",0,5374,14.72328767
+Michael Williams,35,15571.26,0,6.45,9,"5728 Michael Rue Riosland, NY 38804-1415",Petty and Sons,0,5049,13.83287671
+Laura Turner,42,8934.99,1,6.21,8,"46278 Austin Views Apt. 675 Port Paulfurt, KS 08809-6244","Johnson, Myers and Martinez",0,5451,14.93424658
+Adam Porter,48,10746.37,1,4.22,8,"92600 Kevin Cape South Sandraberg, NH 47456-5208",Anthony-Wood,0,7163,19.62465753
+Jay Mosley,40,6402.3,0,4.28,7,"885 Samantha Estates Apt. 694 Michaelland, NC 35223","Martinez, Gonzales and Williams",0,3800,10.4109589
+Kathleen Salazar,31,5387.75,0,6.83,9,"226 Zimmerman Haven Suite 223 Lake Jennifer, IN 39817",Morales-Miles,0,6444,17.65479452
+Robert Russo,58,9703.93,0,5.16,11,"976 Thomas Garden Lake Chad, DC 12638-0139",Hanna-Leonard,1,5689,15.58630137
+Anna Bryant,39,8801.86,1,4.43,10,"30668 Isabella Freeway Suite 428 Lake Kellyhaven, MP 89074-5017",Bennett Inc,1,6770,18.54794521
+Linda Moore,40,7864.63,0,4.56,9,"2736 Sharon Spring South Joshuafort, FM 69643",Wilson PLC,0,6226,17.05753425
+Taylor Brown,37,10076.71,0,6.5,7,"996 Lopez Place Davidfurt, SD 52712-6329","Villanueva, Woods and Johnson",0,4638,12.70684932
+Nicholas Williams,43,11334.3,0,3.47,9,"600 Rachel Manor Port Mary, SD 03631-0936",Haley Inc,0,4268,11.69315068
+James Shah,47,9324.49,1,4.91,6,"66256 Danielle Ford New Maureen, MS 47550","Wilson, Collins and Lee",0,6514,17.84657534
+Jodi Thompson,35,11391.46,1,7.59,10,"4379 Sandoval Stravenue Suite 998 New Ryanberg, NM 05443-2529",Soto PLC,0,5024,13.76438356
+Jessica Gutierrez,39,4994.48,0,5.02,8,"0347 Glenn Springs Kellyview, GU 58381-4038",Moreno-Sharp,0,3349,9.175342466
+James Contreras,46,11119.11,1,3.51,14,"10454 David Greens South Jenniferbury, FM 87283-5336",Taylor-Robbins,0,6139,16.81917808
+Stephanie Gonzales,36,11550.29,0,6.46,13,"437 Alex Glens Melindaburgh, ID 78010-8240",Young-Dunn,1,4277,11.71780822
+David Bowers,49,12893.19,0,5.13,7,"5737 Bowman Throughway Suite 494 Port Austinbury, AK 56390-6671","Anthony, Walter and Moore",0,6017,16.48493151
+Charles Ellison,43,10746.69,0,8.62,9,"7082 Paul Divide Suite 132 New Nicolas, WI 35732",Mills Group,0,5144,14.09315068
+Steven Stevenson,52,7460.05,0,5.39,12,"61756 Walls Ridges East James, IA 34568",George Inc,1,4364,11.95616438
+Zachary Howard,49,9000.36,0,4.13,11,"PSC 9781, Box 0250 APO AP 24732","Peterson, Morgan and Wilson",0,4573,12.52876712
+Adriana James,36,10448.09,0,4.13,8,USNV Ferguson FPO AP 58507,"Doyle, Butler and Coleman",0,3460,9.479452055
+Dr. Kathleen Wiley,45,8665.79,0,5.09,9,"1615 Angela Valley Henryfurt, ID 45145-3704",Clark Group,0,6238,17.09041096
+David Sweeney,34,7324.32,0,6.69,10,"755 Ashley Motorway Suite 227 West Rachel, NH 67933-7552","Adams, Dominguez and Vasquez",0,3940,10.79452055
+Brenda Fuentes,44,9214.98,1,6.44,7,"443 Shari Plains Apt. 479 Tiffanyside, TN 88122","Boyd, Jennings and Gutierrez",0,3495,9.575342466
+Michael Payne,44,11768.65,0,5.54,7,"59672 Nash Cove Apt. 855 Jeremyshire, GU 93725",Campbell-Davenport,0,7147,19.58082192
+James Newman,35,9766.95,1,4.59,13,"1317 Dillon Gardens Michaelville, ME 91569-7889","Griffin, Tucker and Lee",1,6422,17.59452055
+Jeff Davis,43,8583.5,1,4.39,10,"115 Andrews Vista South Kristinchester, SD 82774-5194","Klein, Dalton and Doyle",0,4055,11.10958904
+Jeremiah Lee,45,12783.21,1,4.47,10,"03538 Gonzalez Forges Hamiltonbury, CA 87284",Snyder PLC,0,3589,9.832876712
+Alyssa Harper DDS,45,9874.69,1,2.41,9,"63593 Hector Mission South Williambury, IA 79862-2416",Garza-Alexander,0,6965,19.08219178
+Connor Knapp,41,9219.95,1,5.21,10,"7805 Kerri Route Marystad, UT 08020","Smith, Simpson and Wolf",0,3660,10.02739726
+Frances Jenkins,32,6367.22,1,2.84,10,"80428 Harris Islands Ethanfurt, CT 42032-8161",Boyd-King,0,3921,10.74246575
+Michelle Davis,33,12638.51,1,5.01,8,"9180 Amanda Prairie Apt. 887 Grayborough, WA 18335",Watts-Kennedy,0,6989,19.14794521
+Nathan Gross,42,10276.33,1,6.54,11,"1136 Beasley Mountains Apt. 622 Smithton, UT 09411-9465","Robinson, Brown and Stephens",1,6665,18.26027397
+Sandra Hogan,37,12766.24,0,3.72,9,"12928 Heather Island Apt. 889 East Michelle, KY 96712-4016",Yu-Murillo,0,5585,15.30136986
+Jason Phillips,46,8418.81,1,7.19,6,"8928 Benjamin Summit Suite 264 North Samanthabury, AR 01364-7776",Davis-Bass,0,4018,11.00821918
+Kevin Gordon MD,42,10807.46,1,6.74,7,"66383 Williams Brooks Lake Richardside, NJ 36694","Dougherty, Guzman and Martin",0,6563,17.98082192
+Wendy Wells,41,8907.76,0,6.99,7,"81421 Joseph Canyon Apt. 100 Josephton, MT 11927-8464","Sanchez, Ferguson and Ramos",0,3307,9.060273973
+Amber Martin,40,8083.76,0,4.76,7,"5487 Rodriguez Fork Ballberg, MP 65143-5880",Kelly-Greene,0,6060,16.60273973
+Brittney Stokes,41,6172.23,0,4.28,8,"1045 Kimberly Avenue South John, AR 19601",Hood-Webb,0,4340,11.89041096
+Mark Marquez,55,9743.57,0,5.89,8,"631 Christopher Mount South Abigailport, LA 19480",Martin-Cobb,0,5924,16.23013699
+Troy Ochoa,32,5756.12,0,5.9,8,"35985 Strong Islands South Kennethshire, LA 68247-0544",Roberts-Schaefer,0,4899,13.42191781
+Anthony Green,52,12010.74,0,5.09,8,"824 Ryan Orchard Rebeccabury, FL 02869","Miller, Gardner and Harris",0,5693,15.59726027
+Zachary Johnson,28,8670.98,0,3.99,6,"88565 Wright Loop East Kyle, AS 27859",Johnson-Conley,0,6903,18.91232877
+Angela Holloway,40,12919.92,0,4.23,11,"7488 Dana Mountain Suite 133 Lake Desireeport, MD 40139-0534",Ray-Rodriguez,0,5813,15.9260274
+Cheryl Hayes,51,10776.82,0,5.1,5,"667 Diaz Row Garnerview, IN 81368-5410","Hill, Roberts and Melendez",0,6841,18.74246575
+Kimberly Carrillo,37,7239.49,1,5.01,9,"513 Bullock Alley New Diane, NM 39999",Rodriguez PLC,0,4547,12.45753425
+Darren Chavez,35,10166.67,0,4.65,10,"PSC 5667, Box 8312 APO AP 00654","Hatfield, Lane and Solomon",0,5794,15.8739726
+Dana Bailey,52,7077.34,1,5.6,8,"61381 Cassandra Cliffs Apt. 605 West Frederickberg, PW 73455-0264","Gibson, Frost and Rivera",0,3613,9.898630137
+Paula Willis,36,8514.8,1,4.01,11,"8191 Lopez Prairie Apt. 038 Cookefurt, DE 64637-6065",Flores-Ochoa,0,5525,15.1369863
+Aaron King,46,7504.79,0,5.98,8,"38346 Smith Prairie Arnoldside, MD 33861-4885",Hernandez PLC,0,6713,18.39178082
+Steven Mendoza,50,13247.31,0,3.48,6,"6699 John Burg Suite 410 West Wendyview, PW 56120",Caldwell-Vargas,0,5574,15.27123288
+Ryan Brown,34,12397.49,0,4.93,9,"91641 Wright Views Stephenstad, MT 83238-3650","Gutierrez, Garcia and Miller",0,3536,9.687671233
+Melanie Cain,40,11916.26,0,4.51,7,"3046 Harrison Plains Montgomeryberg, ID 86180",Sims and Sons,0,3915,10.7260274
+Katie Sutton,40,11611.51,1,5.64,14,"564 Amanda Park Apt. 388 Watsonport, NJ 61471-7559",Patrick Inc,1,5580,15.28767123
+Daniel Johnson,42,12888.85,1,4.79,8,"01614 Parker Garden New Patricia, SD 99014",Turner and Sons,0,5662,15.51232877
+Joshua Cooper,41,9608.45,0,5.81,7,"097 Sherry Stream Apt. 739 North Annebury, ID 33014-7371",Patel-Frederick,0,6181,16.93424658
+Brittany Martinez,39,13029.61,1,4.83,8,"4019 James Street Apt. 731 North Carmen, OK 01929","Ryan, Mcdonald and Garcia",0,3612,9.895890411
+Kristen Terry,39,10292.19,0,4.99,8,"2091 Antonio Tunnel Apt. 841 Gibsonburgh, GU 98706",Rodriguez Group,0,3609,9.887671233
+Richard Bell,47,13359.2,1,4.55,8,"007 Davis Squares Flynnchester, SC 79849",Anderson Group,0,3349,9.175342466
+Andrew Leonard,41,14099.03,1,4.56,7,Unit 6154 Box 5113 DPO AP 65306-0703,"Cruz, Carter and Washington",0,3497,9.580821918
+Angela Ross,39,13574.53,1,5.69,10,"1008 Ricky River Port Joshua, GA 42542",Miller-Ramirez,0,4177,11.44383562
+Gregory Blake,41,5387.41,1,4.17,8,"25024 Rasmussen Haven Port Brendantown, UT 25626-9953","Brooks, Sutton and Castro",0,4569,12.51780822
+Dean Spears,37,11945.5,1,5.37,8,"25364 Snyder Bridge Cookton, WI 66968",Watkins-Gill,0,6415,17.57534247
+Catherine Johnston,38,15509.97,0,4.65,8,"590 Ware Mission East Markhaven, PR 46489","Thomas, Marks and Hurst",0,7025,19.24657534
+Anthony Mooney,41,9014.9,1,4.45,7,"9131 Russell Court Suite 160 South Michellefurt, PW 79597",Knight-Price,0,5428,14.87123288
+Jeffrey Simpson,42,7529.23,1,5.86,7,"913 Thomas Dale Harristown, OR 05449-4141","Thompson, Vaughan and House",0,7166,19.63287671
+Donna Good,37,12713.9,0,9.15,8,USNV Hill FPO AE 43418,"Alexander, Goodwin and Johnson",0,5788,15.85753425
+Diana Jackson,51,9879.37,0,3.55,10,USNS Burnett FPO AA 61045,Stephens-Chavez,0,6440,17.64383562
+Joshua Cole,38,8097.01,0,4.32,7,"65431 Elizabeth Rest Apt. 912 Lake Stephanie, SD 65477-1657",Miller LLC,0,5037,13.8
+Michael Dominguez,29,10203.18,1,5.82,8,"3043 Walters Loaf Suite 575 Christophermouth, TN 25692",Guzman-Hunter,0,4286,11.74246575
+Jason Hebert,40,10606.97,1,4.11,10,"26996 Nicole Ridge Suite 342 Lake Robertside, OK 04293",Hawkins-Escobar,0,4577,12.53972603
+Gregory Chandler,38,9419.66,1,5.24,9,"863 Marquez Brooks West Tommychester, MT 16982-2044",Gomez-Petersen,0,7127,19.5260274
+Jose Hoffman,43,10300.24,0,6.44,8,"244 Johnson Court Lake Justin, MD 66889-8251",Rice PLC,0,6315,17.30136986
+James Rivas,38,9557.2,0,4.47,8,"90866 Harmon Radial North Jennifermouth, MI 55389","Allen, Hernandez and Bryant",0,6837,18.73150685
+Jamie Moore,51,6114.85,1,4.7,9,"435 Hernandez Inlet Apt. 727 Josephfort, RI 51403",Herrera-Dodson,0,4341,11.89315068
+Willie Proctor,47,8291.93,0,4.47,7,"62726 Tracey Passage Apt. 685 South Brittany, RI 28461",Schmidt Group,0,4901,13.42739726
+Mrs. Elizabeth Salas,48,9722.23,1,5.98,6,"393 Underwood Court Apt. 802 East Christopher, FM 75364",Hall-Berger,0,4299,11.77808219
+Mathew Rivera,48,9219.4,1,5.91,6,"05272 Angela Unions Suite 032 Lewischester, WV 61156-3281",Zamora-Cherry,0,5170,14.16438356
+Kathryn Petersen,40,12453.72,1,4.83,9,"4030 Sullivan Viaduct Apt. 877 Lake Anthony, VT 89429",Nguyen-Wright,0,6936,19.00273973
+Carol Young,38,7491.55,0,5.66,12,"31037 Gregory Creek Brooksmouth, FL 10099",Dunn LLC,0,3715,10.17808219
+Cindy Olson,33,5738.82,0,7.66,7,"423 Victoria Plain Suite 444 Brennanland, AL 79485-6882",Mann Ltd,0,4076,11.16712329
+Patrick Edwards,47,9166.22,0,3.51,9,"215 Gardner Islands Apt. 747 East Jonathanmouth, AL 62844-5315",Pierce and Sons,0,3847,10.53972603
+Kara Anderson,47,9182.81,1,6.45,11,"19845 Hudson Mission Michaelmouth, GA 90290","Douglas, Fleming and Munoz",0,4916,13.46849315
+Patricia Combs,44,8917.57,0,4.28,6,Unit 1984 Box 6538 DPO AE 54529-1395,Mcintosh LLC,0,7012,19.2109589
+Kayla Lopez,41,8427.12,0,4.37,6,USNS Mckenzie FPO AA 31440-7156,Castro PLC,0,5006,13.71506849
+Benjamin Huff,45,8871.53,0,3.76,8,"205 Hall Mission Apt. 211 South Matthew, HI 81737-8521","Hurley, Moody and Gomez",0,6782,18.58082192
+Dominique Schneider,43,12378.57,1,4.04,8,"68378 Jeffrey Locks Apt. 678 Gibbsstad, OR 40474",Ford LLC,0,6628,18.15890411
+Jessica Campbell,43,7277.27,1,5.98,8,"510 Armstrong Square Davisshire, SC 57672-9166",Bates and Sons,0,4027,11.03287671
+Laura Williams,55,5720.98,1,6.63,8,"147 Antonio Roads South Sara, KY 70646-6480",Mcneil-Hayes,0,4625,12.67123288
+Jerome Pitts,39,9528.99,0,5.97,8,"4909 Mcdonald Mews Johnsonmouth, CT 20707",Brock-Lee,0,5748,15.74794521
+Kiara Vasquez,38,13074.81,1,4.67,7,"79384 York Cliff Suite 810 Lake Kristen, SC 81231-6853","Gonzales, Fuller and Cole",0,5259,14.40821918
+Andrea Warner,46,10469.5,0,6.54,10,"753 Hernandez Pines Apt. 505 North Manuelstad, MI 14141-9782",Bailey LLC,0,5302,14.5260274
+Patrick Robinson,47,7396.1,0,4.11,11,"753 Sara Fall Lake Erinmouth, OK 02340-4525",Tran-Rodriguez,1,4221,11.56438356
+Jack Ortega,42,14242.7,0,5.79,10,"49625 Joseph Mountain West Brandon, AL 19037-8797",Anderson-Evans,0,5956,16.31780822
+Kyle Mcguire,30,10183.98,1,5.14,9,"1005 Kevin Mews Bennettmouth, VI 93240-6963","Smith, Salazar and Ward",0,6071,16.63287671
+Penny Perez,44,10309.15,1,6.35,9,"725 Stephanie Springs Apt. 350 South Brianbury, MP 98006",Davis-Travis,0,7201,19.72876712
+Michael Lam,40,7675.52,1,4.31,11,"63714 Sawyer Glens New Tonimouth, FL 73286-2490",Olson-Davis,0,4873,13.35068493
+Kelly Carroll,37,14383.36,0,7.84,10,"8268 Baker Rapid Suite 712 Alexiston, TN 05207-2057","Juarez, Pugh and Vargas",1,5291,14.49589041
+Dominique Kemp,40,10370.72,1,4.35,5,"478 James Spurs North Thomas, MT 77158-1870",Richardson Inc,0,3472,9.512328767
+Brenda Haley,41,14069.41,1,1.62,10,USS Barr FPO AE 09092,Forbes LLC,0,5464,14.96986301
+Joseph Bauer,33,11370.28,1,4.4,6,"580 Beasley Junctions Apt. 927 Woodston, AZ 17941",Patterson LLC,0,5683,15.56986301
+Anthony Vega,44,9351.88,1,4.32,6,"PSC 9086, Box 2290 APO AP 24944-0330",Hall Group,0,5157,14.12876712
+Vanessa Hodge,38,8370.15,0,8.6,5,"29252 Powell Brook Suite 931 Port Scottland, MT 15769-3539",Li Ltd,0,6091,16.68767123
+Benjamin Richard,44,5002.58,0,4.57,11,"341 Horne Parks Apt. 964 Wallermouth, AZ 23035","Johns, Ross and Harris",0,5848,16.02191781
+Keith Perez,45,7748.34,0,4.2,8,"467 Shannon Islands Apt. 468 Higginsville, GU 54051",Jensen-Smith,0,6178,16.9260274
+Tammy Reed,49,13173.8,1,6.36,12,"3067 Lindsay Road Apt. 683 Port Jonathan, NY 84626-8850",Russo-Rivas,1,6564,17.98356164
+Rita Young,44,8748.36,1,6.32,10,"4331 Quinn Fords Suite 546 Traceyfort, CO 47194-7606","Butler, Riggs and Brown",0,3645,9.98630137
+Dr. Brandon Adams,42,10500.77,0,5.68,6,"93971 Jacob Flats Port Shannonton, IN 95823-2039",Friedman-Carroll,0,4482,12.27945205
+Mallory Powell,48,9921.89,0,3.73,9,"6312 Stuart Stravenue Port Wesleychester, MN 71667-5670",Carter-Novak,0,4396,12.04383562
+Christopher Price,43,10598.35,1,6.72,8,"PSC 8020, Box 7594 APO AE 50638",Porter-Johnson,0,7197,19.71780822
+Amanda Hernandez,38,10298.29,1,5.07,9,"4792 Amy Wall Apt. 296 Olsenchester, VA 69141-5857","Barry, Brown and Smith",0,3773,10.3369863
+Evan Davis,46,13296.89,1,4.81,6,"63845 Bell Mission Browninghaven, VA 72168",Willis-Bradshaw,0,5128,14.04931507
+Barbara Watkins,37,8316.89,0,3.6,8,"86043 Michael Ridge Lindseyland, SD 36903-4426","Benitez, Durham and Lee",0,4030,11.04109589
+Gina Richardson,33,13157.08,1,5.04,10,"44577 John Keys Robertview, FL 73433-8410",Murphy Inc,0,6986,19.13972603
+Teresa Thompson,37,13036.52,1,3.83,6,"762 Donald Field Suite 361 South Ronald, ME 08806","Snow, Martin and Fowler",0,6059,16.6
+Judy Montes,32,12479.72,0,4.67,8,"405 Amanda Junctions West Dustinshire, MH 84757-2573",Fischer PLC,0,3846,10.5369863
+Amy Stanley,43,9060.28,1,4.95,6,"906 Kelly Courts Suite 424 Lake Michaelborough, NV 63970",Johnson-Nelson,0,5463,14.96712329
+Cynthia Burns,47,12987.28,0,5.86,10,USCGC Gould FPO AP 18053-9165,"Perez, Miller and Mcdowell",0,6605,18.09589041
+Cynthia Norton,37,9191.58,0,5.56,9,"765 Tricia Row Karenshire, MH 71730",Love-Jones,1,3540,9.698630137
+Alexis Allen,43,7686.13,1,7.17,8,"7448 Jason Ridges Heatherfort, GU 92916-6774",Jones and Sons,0,3289,9.010958904
+Greg Swanson,44,11794.91,0,6.32,6,"446 Rodney Ridge Suite 282 West Williamside, MA 83236",Jackson-Garcia,0,4603,12.6109589
+Eugene Robertson,41,7464.08,0,3.74,8,"87999 Knight Pine Apt. 281 Morenoland, ID 20602-9996",Miller-Wagner,0,6412,17.56712329
+Cathy Carney,42,9261.41,0,3.92,9,"7816 Cynthia Unions Apt. 858 Elizabethhaven, KY 51905-4106",Carr and Sons,0,5938,16.26849315
+Joseph Hall,35,13480.91,1,4.41,7,"6926 Martin Ramp Thomastown, AZ 58814",Anderson PLC,0,6310,17.28767123
+Carol Johnston,33,14160.05,1,4.61,7,"303 Brittany Landing Suite 749 Meghanmouth, TX 27021-4399",Lewis-Wilson,0,3602,9.868493151
+Paula Rivera,45,13118.56,0,4.89,7,"2518 Vargas Highway Suite 437 Port Briannaburgh, PA 26077","Rodriguez, Mcguire and Johnson",0,5615,15.38356164
+Brett Allen MD,45,12309.39,1,4.57,11,"03559 Rodriguez Prairie Apt. 826 Rachelfurt, ND 85441",Brown-Rangel,1,6443,17.65205479
+Jacob Gutierrez,40,11338.94,0,6.23,7,"8489 Christopher Circles Apt. 542 Sarahmouth, AL 61019-4480",Parrish LLC,0,6618,18.13150685
+Tammy Johnson,35,8828.59,0,6.77,9,"653 Smith Avenue South David, GA 19037","Carr, Mills and Wilson",0,6277,17.19726027
+Kristine Moreno,29,13240.01,1,4.58,6,"541 Mills Rest Lake Cynthia, PR 71752",Garcia Ltd,0,4798,13.14520548
+Michelle Johnson,30,8874.83,0,5.56,9,"844 Charles Circles Suite 483 Davisborough, MH 73164-8781","Anderson, Miller and Wilson",0,6928,18.98082192
+Adam Waters,40,11185.62,0,6.26,12,"6040 Juan Forge Parrishville, NJ 27948",Reed Ltd,1,7146,19.57808219
+Robert Hill,46,9322.44,1,2.69,11,"2088 Kelli Way Millertown, MT 37058","Stevens, Harris and Greene",1,5431,14.87945205
+Christopher Whitehead,33,13314.19,0,5.45,9,"323 Farmer Cape Apt. 744 Jonathanfort, NJ 29387-2732",Harvey-Mckay,0,6837,18.73150685
+Adam Strong,50,11775.75,1,4.83,10,"33071 Melody Isle East Matthew, WV 08980-8853",Harvey-Mcdowell,1,5348,14.65205479
+Troy Oliver,40,10041.13,0,7.61,11,USCGC Blake FPO AA 66377-6894,Gates Ltd,1,7000,19.17808219
+Joshua Brown DVM,49,13510.96,1,6.39,9,"4708 Walker Underpass Apt. 264 West David, NE 49246-4362","Shaw, Williams and Andrade",0,6945,19.02739726
+Francisco Martinez,52,8185.22,1,5.76,8,"842 Hebert Wells Suite 823 North Tina, WI 75284-1996","Washington, Watson and Jarvis",0,3273,8.967123288
+Mary Frank,33,10709.39,1,5.22,6,"11007 Tara Plains Apt. 842 South Amy, AK 31218","Ellison, Pace and Vaughan",0,7179,19.66849315
+Christian Mann,40,4762.81,1,5.12,10,"53545 Susan Views Suite 594 New Pamela, OK 73980-0288",Gallagher-Foster,0,6412,17.56712329
+Richard Gardner,35,12936.64,1,3.73,6,"617 Diane River Lake Jillianton, TX 91296-2338",Alexander-Reed,0,5539,15.17534247
+Ashley Jacobs,38,11621.67,1,6.11,9,"018 Mark Centers Suite 973 Mckinneyland, VT 26361-8406",Williamson-Walker,0,4467,12.23835616
+Frank Coleman,39,4316.73,1,4.79,9,"686 Bonnie Locks Suite 704 Hayesburgh, SD 23695-5265",Pollard-Lambert,0,7044,19.29863014
+Tamara Keith,39,13091.92,1,4.74,9,"82367 Austin Square Suite 115 New Cheyenne, UT 08356-0301",Mueller Ltd,0,4277,11.71780822
+Thomas Campbell,36,8931.09,1,7.55,7,"PSC 9216, Box 6338 APO AP 73140",Williams LLC,0,6956,19.05753425
+Abigail Jennings,36,12309.23,1,4.76,9,USS Mcgrath FPO AP 33786-7308,"Simpson, Byrd and Miller",0,4949,13.55890411
+Douglas Padilla,38,10863.05,1,5.59,11,"063 Andrew Harbor New Kathleenbury, AR 48898",Martinez Ltd,1,6363,17.43287671
+Brittany Hopkins,55,5024.52,0,8.11,9,"2529 King Knoll Apt. 210 Michelleshire, NH 14266",Dixon-Love,1,5710,15.64383562
+Monica Hernandez,38,9347.47,0,8.47,8,"8151 Ross Gardens Apt. 699 Randallton, NM 53386-6929",Finley-Moore,0,7188,19.69315068
+Meghan Jackson,46,9844.79,0,3.57,11,"6574 Travis Extensions New Casey, RI 40982",Phillips-Peters,0,5748,15.74794521
+Monique Medina,49,15005.43,1,5.27,12,"22013 Matthew Square Johnsonland, LA 27505-9242",Martin-Harris,1,4812,13.18356164
+Jeffrey Trevino,37,13268.55,0,3.92,11,"0295 Mason Vista Suite 110 Ryanbury, IA 14087",Price-Ramirez,0,3491,9.564383562
+Melissa Hall,32,10716.75,0,5.12,8,"550 Lindsay Bypass Suite 011 South Jamietown, MH 27730-3707","Bates, Montgomery and Rodriguez",0,6941,19.01643836
+Michelle Holloway,49,12458.8,0,5.04,9,"6431 Kimberly Harbors South Dylan, MS 05388-2846","Martinez, Clark and Jackson",1,4634,12.69589041
+Harold Griffin,41,6569.87,1,4.3,11,"1774 Peter Row Apt. 712 New Autumn, MT 18782","Snyder, Lee and Morris",1,3838,10.51506849
+Kenneth Alexander,30,8403.78,1,4.13,7,"032 Jorge Trail Apt. 091 Brianmouth, ID 23964",Torres Inc,0,7033,19.26849315
+Patrick Bell,41,11699.26,0,6.99,12,"93345 Monique Tunnel Apt. 431 North Chase, NJ 30518",Clark-Kramer,1,5660,15.50684932
+Theresa Terry,44,8819.13,1,4.38,10,"2927 Butler Keys Suite 851 West Christophermouth, MS 35752-5027","Campbell, Moore and Garrett",0,5610,15.36986301
+Christopher Yates,45,6452.83,1,4.41,6,"PSC 7127, Box 3035 APO AP 88800-1111","Hernandez, Middleton and Brewer",0,4787,13.11506849
+Brian Morse,46,9982.55,1,4.75,7,"7865 Gutierrez Expressway Suite 948 Tiffanyside, AR 59662-2367",Robinson Inc,0,5991,16.41369863
+Brenda Ruiz,44,7193.84,0,6.22,7,"34011 Montgomery Terrace Reynoldsmouth, MI 62031-7230",Avery Inc,0,3248,8.898630137
+Kathryn Malone,46,12261.79,1,3.72,10,"52750 Roberts Via Stephenstad, ME 82199-5372",Stewart-Nichols,0,5702,15.62191781
+Joshua Brown,31,5304.6,0,5.29,9,"0495 Jessica Forge Toddfort, VT 54080-8512",Wang and Sons,0,6378,17.4739726
+Laura Fleming,41,10179.92,1,5.97,10,"7023 Courtney Lodge Suite 935 Coxtown, NE 89508","Knight, Hammond and Mccoy",1,5695,15.60273973
+Austin Hays,41,9516.87,0,4.94,7,"55004 Schmidt Fort Apt. 448 North Samanthaland, AR 63822",Austin Ltd,0,6315,17.30136986
+Tony Boone,49,8232.11,0,6.84,8,"1484 Carter Court Stephentown, FL 02705-7717",Lopez-Nelson,0,7104,19.4630137
+Molly Perez,36,11079.61,1,4.12,9,"236 Smith Lake Suite 670 West Charles, OK 98173",Allen PLC,0,5127,14.04657534
+Wayne Clark,43,6471.68,0,4.93,9,"72663 John Turnpike West Ryan, NY 72119-1924",Brown-Coleman,0,6311,17.29041096
+Robin Woods,41,12008.34,1,4.94,7,"404 Joshua Estate Apt. 074 Jacobsonside, CT 88758-3164",Bright PLC,0,5758,15.77534247
+Lisa Lee,45,13100.75,1,7.79,10,"04983 Johnson Park Elizabethfurt, MT 88532",Clark-Dawson,0,5623,15.40547945
+Tiffany Case,42,7351.72,0,5.26,9,"0792 Denise Lodge Apt. 903 Jenniferchester, HI 96154-9657",Clark Inc,0,3656,10.01643836
+Cameron Brown,39,11490.75,0,4.93,8,"783 Reyes Extension Suite 224 North Angela, IA 45864",Shaw-Jackson,0,3933,10.77534247
+Tammy Williams,52,9065.28,0,3.99,5,"6720 Barbara Square Christopherchester, UT 54226",Lawrence-Johnson,0,5768,15.80273973
+Margaret Moore,44,10638.65,0,5.54,6,"2556 Grant Points New Christopherton, CA 76121-6565",Wright PLC,0,5596,15.33150685
+Natalie Hodges,52,9893.92,0,6.91,7,"8419 William Square Apt. 695 Martinville, RI 34133",Perry and Sons,0,6118,16.76164384
+Holly Caldwell,37,11523.63,1,3.56,7,"020 Amy Groves Suite 845 Phillipsport, AL 40594","Spencer, Young and Shaw",0,3988,10.9260274
+Casey Mcdaniel,41,9918.77,0,4.02,10,Unit 5523 Box 7609 DPO AA 77484-6339,Bishop and Sons,0,3496,9.578082192
+Sean Macias,47,11306.1,0,6.01,7,"911 Kent Point Anthonytown, KS 47499",Jimenez Group,0,7028,19.25479452
+Richard Rojas,54,8092.55,1,4.55,10,"01175 Soto Place Lake Brittany, KY 33704-2728",Dominguez-Fischer,0,4535,12.42465753
+Monica Graham,40,13987.59,1,5.58,7,"3077 George Views Suite 883 Vangmouth, WI 86289",Anderson Group,0,3500,9.589041096
+Keith Bowman,46,14664.0,0,6.54,8,"36569 Richard Run Jacksonmouth, MN 02512",Garrett-Turner,0,4747,13.00547945
+Marc Price,40,10638.66,0,4.35,10,"9411 Robinson Corners Apt. 595 North Samuelborough, GA 97735",Hayes-Hill,0,6274,17.1890411
+Daniel Washington,54,12147.83,1,4.17,8,"1537 Mccullough Canyon Rodriguezview, AZ 74625-8762",Reeves-Scott,0,4520,12.38356164
+John Barber,43,10530.33,1,4.14,7,"74415 Maxwell Walks Apt. 242 North Brandonland, AR 13900-6164",Taylor-Patel,0,4243,11.62465753
+Eric Kelley,43,10271.19,1,5.31,14,"98472 Meghan Mall Port Lauren, LA 49472","Santos, Hoffman and Harper",1,5186,14.20821918
+Thomas Richardson,44,10445.76,0,7.02,8,"8204 Leach Point Suite 900 Port Melissafort, TN 80024",Schmidt-Schroeder,0,4006,10.97534247
+Jonathan Collier,46,10363.63,0,5.84,10,Unit 2672 Box 5909 DPO AE 56165-8636,"Turner, Hodges and Turner",0,3336,9.139726027
+Kevin Mueller,41,11916.22,0,6.5,11,"6157 Frank Gardens Suite 019 Carloshaven, RI 17756",Wilson PLC,1,4430,12.1369863
+Lauren Campos,51,10328.42,1,5.12,7,"123 Corey Divide Suite 626 New Hannahtown, KY 62519",Cannon Inc,0,3791,10.38630137
+Kathleen Reid,42,7915.44,1,6.17,8,Unit 7599 Box 9818 DPO AP 02154,Williams PLC,0,4459,12.21643836
+John Thomas,53,13655.59,1,2.05,10,"342 Jensen Dam West Kylehaven, PW 89702-0398","Sanchez, Carter and Gross",1,4296,11.76986301
+Jeffrey Hunt,42,10236.95,1,5.71,8,"479 Samantha Groves Suite 505 Morrowshire, CA 94582-2855",Garcia Group,0,4310,11.80821918
+Tammy Shepherd,48,11740.0,1,4.97,11,"234 Gonzalez Terrace Santiagohaven, CO 28918-5500",Martin Ltd,1,5321,14.57808219
+Zachary Sanchez,49,8131.64,1,7.1,7,"39704 Troy Pines Suite 887 South Amber, WI 13510",Dawson-Porter,0,5269,14.43561644
+Mrs. Brittany Lopez,43,10938.11,0,3.21,8,"2493 Robert Road South Denise, IA 86444",Brown-Weaver,0,7186,19.68767123
+Shane Jones,38,7713.12,1,5.41,9,"PSC 2239, Box 8378 APO AA 67843",Wise Inc,0,3513,9.624657534
+Kevin Chapman,35,8058.73,0,6.88,9,"40094 Manning Pass Travisburgh, MT 80542",Ortega Group,0,3499,9.58630137
+Jeffrey Thompson,42,6523.74,0,2.71,8,"7280 Douglas River Apt. 701 Suzanneport, KS 56534","Peters, Rodriguez and Smith",0,4498,12.32328767
+Brian Young,49,10522.21,0,7.25,14,Unit 6711 Box 7964 DPO AA 27820,Munoz Ltd,1,3978,10.89863014
+Monique Delgado,30,10960.52,1,5.96,9,"781 Cassie Flat Austinville, AS 10515-8328",Silva-Guerra,0,6784,18.58630137
+David Sanders,41,8021.05,1,3.16,9,Unit 6283 Box 6735 DPO AP 09454-8286,Wilson PLC,0,3280,8.98630137
+Amber Carr,44,10965.95,1,4.11,8,"95266 Mary Fort West Kennethmouth, WV 43523","Davis, Mccormick and Carson",0,4835,13.24657534
+Tamara Williams,31,12264.68,1,5.88,8,"524 Taylor Lights Garrettfort, IA 35266",Tucker PLC,0,4276,11.71506849
+William Burns,38,7673.0,1,7.42,7,"432 Allen Station North Rebecca, MA 78424-2850","Santos, Hughes and Miller",0,7155,19.60273973
+Nicole Olson,40,8283.32,1,5.1,13,"11488 Weaver Cape Hernandezberg, WI 63417-8544","Smith, Kim and Marshall",1,4694,12.86027397
+Heather Hernandez,42,8519.64,0,3.99,8,"6815 Andrea Isle Lindseyborough, OR 26077-2763","Carr, Esparza and Flores",0,7152,19.59452055
+Vanessa Donaldson,52,10697.72,0,8.35,8,"08605 Scott Stream Apt. 968 New Andrea, DC 08316-2838",Davis Group,0,4520,12.38356164
+Andrea George,43,12691.45,0,4.45,11,"9089 Jennifer Brooks Suite 571 New Lisa, WA 53342-5359","Johnson, Fields and Anderson",0,4028,11.03561644
+Amy Morris,45,9951.97,1,4.4,6,"017 Gutierrez Fork New Benjamin, VA 99400","Patel, Smith and Campos",0,3833,10.50136986
+Dr. Michael Contreras,45,10364.82,0,5.93,5,"53891 Paula Corners Apt. 946 West Michael, ME 42796-1668",Holt-Rogers,0,3325,9.109589041
+Jennifer Garcia,38,12913.55,1,4.73,7,"9071 Erickson Ridges Apt. 133 Glennberg, NE 87693",Williams LLC,0,6527,17.88219178
+Brandon Ortiz,37,8286.87,1,6.25,8,"276 Thompson Field Apt. 992 South Victoriaton, SC 12848-8182",Ewing Group,0,6500,17.80821918
+Brandon Wilson,32,8575.71,0,4.26,9,Unit 6545 Box 5723 DPO AP 79461,"Parker, Hoffman and Pugh",0,6892,18.88219178
+Eric Terry,42,16371.42,1,3.84,10,"2384 Lucero Trafficway Suite 201 Campbellchester, SD 24554-7364",White-Thomas,0,3937,10.78630137
+Casey Hess,43,9399.92,1,4.98,8,"132 Angela Station Suite 770 Hillfort, LA 66223-8625",David-Woods,0,4071,11.15342466
+Holly Hill,43,5805.53,0,5.44,5,"6985 Kevin Flat South Debra, CO 13171",Shaw LLC,0,3958,10.84383562
+David Morrison,35,8297.87,0,5.42,8,"7000 Jack Lights Suite 115 Owensfurt, TN 18961-6571","Carpenter, Johnson and Krueger",0,5782,15.84109589
+Vanessa Romero,44,12227.39,0,6.46,7,"6571 Barbara Junctions Buckleychester, PA 35917-7024","Smith, Wilson and Reeves",0,5830,15.97260274
+Jonathan Cooley,40,6590.63,1,4.52,7,"3012 Kimberly Lights West Teresa, CA 83239",Larsen-Johnson,0,4948,13.55616438
+Victoria Shaffer,34,9919.38,0,4.43,8,"2776 Maxwell Falls Lake Brian, MP 68585-6704",Green LLC,0,3707,10.15616438
+Walter Bates,40,10180.59,1,6.5,10,"58605 Wiley Manor Apt. 796 Atkinstown, TX 41691",Jones LLC,0,4798,13.14520548
+Charles Thompson,36,14003.88,1,3.54,6,"066 Jenkins Walks Barbaramouth, LA 76409",Sawyer and Sons,0,6762,18.5260274
+Heather Figueroa,36,12668.26,0,4.54,12,"945 Blankenship Plain Suite 062 East Christopherville, MI 15647-1190",Martin and Sons,0,6669,18.27123288
+John Hawkins,41,13135.26,1,5.27,9,"941 Alan Glens Suite 569 Shannonborough, NM 03091-2099",Smith Ltd,0,4169,11.42191781
+Adam Harris,44,9815.03,1,4.9,9,"40488 Michael Forge Lake Heatherbury, OK 21867","Smith, Oconnor and Brown",0,3410,9.342465753
+Joshua Huff,49,8268.74,1,5.21,8,"064 Laurie Manor Suite 944 East Jimmy, IN 53776","Rivera, Perkins and Brown",0,6097,16.70410959
+Brittney Nichols,38,5353.97,0,6.25,9,"85040 Denise Mills West Lynn, TN 21871","Johnson, Mills and Murphy",0,5004,13.70958904
+Ryan Martin,34,8772.26,0,5.78,9,"930 Carrie Harbor Suite 044 New Adamtown, MP 74903",Jones Inc,0,4244,11.62739726
+David Rodriguez,38,8642.01,1,4.76,11,"7318 Graham Ville Apt. 633 Gibsonview, MI 04337-6720",Walker-Baker,1,4064,11.13424658
+Sally Smith,45,11575.84,0,5.51,9,"75262 Robert Centers Apt. 728 Vanessaside, TX 96244-2416",Webb PLC,0,4806,13.16712329
+Megan Wilson,43,7948.18,0,3.88,7,"871 Campbell Fall Allenville, NY 42045-5154",Montgomery-Edwards,0,7124,19.51780822
+Mark Murphy,47,10718.97,0,5.74,7,"64471 Joel Bypass Apt. 162 Lake Alyssabury, WA 71324-8954",Moore-Rios,0,4145,11.35616438
+Francisco Moore,36,10345.19,1,4.84,10,"7433 Matthew Stream South Susan, NE 04017-0029",Carrillo-Potts,0,3446,9.44109589
+Mary Sanchez,33,10306.21,1,6.36,9,"073 Joseph Knolls Apt. 112 West Mary, NV 59877","Smith, Wright and Price",0,5031,13.78356164
+Kevin Ramos,56,12217.95,1,5.79,11,"5775 Jared Stream Apt. 881 Port Jenniferfort, CO 63506-4063",Olsen LLC,1,3237,8.868493151
+Jesse Mitchell,36,8878.96,1,4.66,9,"4563 Rebecca Rest Lisaville, GA 03268","Dunn, Hopkins and Adams",0,3384,9.271232877
+Sarah Morgan,51,6662.59,1,5.27,9,"2458 Tyler Flats Suite 696 Rebeccaburgh, VA 79274",Braun-Cook,0,5840,16.0
+Erin Gilbert,35,12357.31,0,5.03,10,"7098 Vicki Lane Suite 339 South Dominic, NM 43022-5425","Ware, Williams and Hill",0,4071,11.15342466
+Justin Friedman,38,8473.65,1,4.78,7,"9195 Erin Terrace Suite 818 Lake Feliciaberg, NV 64016-8747",Garcia-Johnson,0,5417,14.84109589
+Riley Gill,41,9091.21,0,4.55,11,"30353 Amber Extension Apt. 202 Austinberg, VA 89084","Robertson, Young and Mcfarland",0,6554,17.95616438
+Kimberly Lewis,52,11828.78,0,5.95,10,Unit 6752 Box 0928 DPO AA 53116-2490,Fischer-Garrison,0,4394,12.03835616
+Bradley Bennett,41,8143.38,1,2.64,5,"04046 Shelby Rapid Blackport, KS 68644","Fisher, Moore and Miles",0,6165,16.89041096
+Keith Robertson,41,11968.78,0,5.08,6,"52601 Burns Lane West Courtney, TN 00410-3545",Spencer Group,0,5426,14.86575342
+Nathan Hammond,53,9683.85,0,5.89,8,"731 Danielle Roads Suite 482 Lisaburgh, ME 92139","Smith, Burke and Gonzales",0,6961,19.07123288
+Joseph Taylor,40,11309.18,0,4.91,7,"170 Kenneth Flats South James, AL 78065",Robertson-Nelson,0,6261,17.15342466
+Dean Beck,32,8011.38,0,5.35,10,"9161 Carmen Village Ernestfort, RI 88511-5609",Wade-Parker,0,4300,11.78082192
+Joshua Walters,51,8840.51,0,2.7,7,USS Mcdonald FPO AA 93590,Bennett Ltd,0,4779,13.09315068
+Brandon Hunter,45,15188.65,0,6.17,8,"285 Rhonda Harbors Trevinochester, TX 18888-5407",Ramos PLC,0,5562,15.23835616
+Douglas Joseph,44,8474.11,0,6.61,14,Unit 9630 Box 8710 DPO AP 69319,Clark PLC,1,4746,13.00273973
+Eric Martin,44,14155.97,1,6.99,8,"162 Paul Freeway Apt. 301 New Jessicaton, SC 29138",Warner-Welch,0,7061,19.34520548
+Sarah Burns,35,11814.59,0,5.89,6,"01740 Cynthia Rest Apt. 545 Bassburgh, MN 95437-1761",Frey-Burke,0,4476,12.2630137
+Daniel Bates,30,10744.14,1,7.16,9,"488 Lewis Village Crawfordborough, WY 43563",Hunt PLC,1,6225,17.05479452
+Jessica Flores,52,14669.61,0,6.28,9,"38975 Jennifer Harbor Apt. 491 West Cody, WA 38692-1960",Wright Ltd,0,4777,13.08767123
+Amber Hobbs,43,10400.88,0,5.84,10,"8044 Bates Spring Jonesborough, LA 63728","Nelson, Ray and Johnson",1,4567,12.51232877
+Justin Moore,51,12780.22,0,6.06,7,"7790 Paul Street Sandraside, AR 55085","Callahan, Miller and Wallace",0,3831,10.49589041
+Thomas Brown,46,13383.25,1,5.27,9,"5098 Daniel Village Apt. 434 North Josephmouth, NJ 26103-2939",Brown-Estrada,0,5654,15.49041096
+Diane Terry,53,13173.82,0,5.26,7,"543 Bell Ranch Apt. 002 Kevinfurt, ID 14051-9447","Walton, Barnes and Simon",0,6559,17.96986301
+John Gardner,52,13368.21,1,4.09,9,"16214 Henry Mission Pearsonside, PR 88434","Sherman, Lopez and Moran",0,6854,18.77808219
+Nicole Friedman,44,8615.52,0,7.39,9,"77755 John River Kendrafurt, MP 02175-9994","Miranda, Summers and Moran",1,6919,18.95616438
+Nancy Martin,34,12567.53,0,3.36,11,"512 Wesley Stream West Scottborough, ND 44332-3438",Diaz-Osborne,0,6024,16.50410959
+Dean Miller,41,9771.22,0,5.81,11,"803 Kelli Crossing Apt. 169 Jimenezberg, WV 56530-4240",Parks-Bradley,1,4505,12.34246575
+Roy Marshall,43,6098.15,0,3.74,8,"55334 William Square Kaylaland, TN 06847-1171","Harrison, Cox and Russell",0,4240,11.61643836
+Kathy Johnson,32,8617.98,1,6.2,10,"570 Smith Mountains Hunterview, OK 46533",Jordan-Murphy,1,6346,17.38630137
+Randy Hayes,43,6715.23,0,4.16,8,"PSC 1001, Box 5072 APO AP 43490",Taylor-Vaughn,1,6798,18.62465753
+Cheryl Bruce,44,9613.84,1,4.38,8,"PSC 5054, Box 2004 APO AP 20629","Oconnor, Hernandez and Bailey",0,4120,11.28767123
+Vanessa Myers,39,13731.45,1,8.15,10,"1150 Archer Point Suite 946 Marksfurt, MH 51860",Welch-Larsen,0,5116,14.01643836
+Emily Roberson,36,12879.7,0,4.7,9,"41199 Welch Stravenue Apt. 518 South Crystalshire, IA 58998-2407",Clements-Summers,0,4465,12.23287671
+Stephen Callahan,42,6635.19,0,6.68,11,USS Booth FPO AP 73462,Shaw-Rivera,1,7006,19.19452055

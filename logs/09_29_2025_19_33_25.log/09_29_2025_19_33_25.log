@@ -1,0 +1,53 @@
+[ 2025-09-29 19:33:26,579 ] 25 root - INFO - Data Ingestion Working Started
+[ 2025-09-29 19:33:26,592 ] 34 root - INFO - Training and Testing
+[ 2025-09-29 19:33:26,599 ] 11 root - INFO - Training and Testing Array ('artifacts\\train.csv', 'artifacts\\test.csv')
+[ 2025-09-29 19:33:26,606 ] 58 root - INFO - Read train and test data completed
+[ 2025-09-29 19:33:26,610 ] 59 root - INFO - Train DataFrame Head : 
+               names  age  total_purchase  account_manager  years  num_sites                                                  location                         company  churn  days  tenure_years
+0    Jasmin Sullivan   43         9891.30                0   5.75         11        22500 Paul Port Apt. 531 Nolanmouth, LA 85060-3073                     Bailey-Rose      0  3836     10.509589
+1    Richard Jackson   46         7638.13                1   4.91          9                   8169 Catherine Dam Grantville, MN 89963                     Riley Group      0  6773     18.556164
+2  Jennifer Anderson   38        11803.58                1   6.97          6              521 Charles Lakes Lake Michaelland, NE 42708  Stewart, Sanchez and Valentine      0  3576      9.797260
+3      William Lyons   43         6298.75                1   4.51          9  2758 Williams Heights Apt. 571 Colleenton, AK 36124-5765        Brown, Conner and Torres      0  3840     10.520548
+4  Mrs. Sherri Zhang   48        11316.41                1   4.74         10                           Unit 8716 Box 6865 DPO AE 33780    Rodriguez, Acosta and Guerra      0  6280     17.205479
+[ 2025-09-29 19:33:26,613 ] 60 root - INFO - Test DataFrame Head : 
+             names  age  total_purchase  account_manager  years  num_sites                                                     location                  company  churn  days  tenure_years
+0     Amber Spears   41        13365.66                1   8.36          9          455 Garcia Via Suite 177 Lake Jefferyside, MN 81187                 Gray Inc      1  6274     17.189041
+1      Joshua Lang   49        11695.04                1   5.64          9             126 Mooney Corners Port Anthonyborough, SD 31819         Simmons and Sons      0  6562     17.978082
+2     Jason Garcia   43         9347.89                1   4.17          8          751 Robert Lock Suite 515 Smithmouth, KS 83199-2220            Reid and Sons      0  6097     16.704110
+3  Curtis Robinson   37        10565.59                0   4.76         10  59027 Andrea Neck Apt. 438 North Makaylaside, OR 67470-1233         Pearson-Gonzales      0  7184     19.682192
+4    Raymond Berry   41         7777.37                0   4.81         12           75210 Mark Mill Apt. 397 Donnamouth, MA 40404-7466  Evans, Logan and Wilson      1  4270     11.698630
+[ 2025-09-29 19:33:26,613 ] 61 root - INFO - Obtaining preprocessing object
+[ 2025-09-29 19:33:26,613 ] 28 root - INFO - Data Transformation Working is started
+[ 2025-09-29 19:33:26,613 ] 33 root - INFO - Pipeline is initiated
+[ 2025-09-29 19:33:26,613 ] 47 root - INFO - pipeline is completed
+[ 2025-09-29 19:33:26,647 ] 78 root - INFO - Applying the preprocessing training and testing data
+[ 2025-09-29 19:33:26,653 ] 16 root - INFO - Training and Testing (array([[ 0.20584162, -0.09594803, -0.95650071, ...,  0.        ,
+         0.        ,  0.        ],
+       [ 0.70206694, -1.02909701,  1.04547753, ...,  0.        ,
+         0.        ,  0.        ],
+       [-0.62120059,  0.69602157,  1.04547753, ...,  0.        ,
+         0.        ,  0.        ],
+       ...,
+       [-0.45579215,  1.49444776,  1.04547753, ...,  0.        ,
+         0.        ,  0.        ],
+       [-0.95201748,  1.14169601, -0.95650071, ...,  0.        ,
+         0.        ,  0.        ],
+       [ 0.04043317, -1.444464  , -0.95650071, ...,  0.        ,
+         0.        ,  1.        ]], shape=(630, 1880)), array([[-0.12497527,  1.34295605,  1.04547753, ...,  0.        ,
+         0.        ,  1.        ],
+       [ 1.19829227,  0.6510698 ,  1.04547753, ...,  0.        ,
+         0.        ,  0.        ],
+       [ 0.20584162, -0.32100095,  1.04547753, ...,  0.        ,
+         0.        ,  0.        ],
+       ...,
+       [-0.62120059,  0.51272319, -0.95650071, ...,  0.        ,
+         0.        ,  0.        ],
+       [-0.78660904, -1.26745655,  1.04547753, ...,  0.        ,
+         0.        ,  0.        ],
+       [ 0.70206694,  0.22897702, -0.95650071, ...,  0.        ,
+         0.        ,  0.        ]], shape=(270, 1880)))
+[ 2025-09-29 19:33:26,655 ] 29 root - INFO - Splitting data into dependant and in-dependant features variable from the train and test set
+[ 2025-09-29 19:33:26,655 ] 33 root - INFO - X_train and Y_train are splitting into dependant and in-dependant
+[ 2025-09-29 19:33:27,341 ] 35 root - INFO - Model: Adaboost, R2 Score: 0.8925925925925926
+[ 2025-09-29 19:33:27,342 ] 42 root - INFO - Model Report {'Adaboost': 0.8925925925925926}
+[ 2025-09-29 19:33:27,552 ] 67 root - INFO - Best Model Found , Model Name is = Adaboost, Accuracy Score is 0.8925925925925926

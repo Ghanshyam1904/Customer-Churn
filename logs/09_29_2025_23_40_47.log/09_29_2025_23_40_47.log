@@ -1,0 +1,13 @@
+[ 2025-09-29 23:40:48,454 ] 97 werkzeug - WARNING -  * Debugger is active!
+[ 2025-09-29 23:40:48,460 ] 97 werkzeug - INFO -  * Debugger PIN: 121-129-736
+[ 2025-09-29 23:40:50,902 ] 97 werkzeug - INFO - 127.0.0.1 - - [29/Sep/2025 23:40:50] "GET / HTTP/1.1" 200 -
+[ 2025-09-29 23:40:53,563 ] 97 werkzeug - INFO - 127.0.0.1 - - [29/Sep/2025 23:40:53] "GET /predict HTTP/1.1" 200 -
+[ 2025-09-29 23:41:42,173 ] 79 root - INFO - Custom data converted to DataFrame successfully
+[ 2025-09-29 23:41:42,353 ] 97 werkzeug - INFO - 127.0.0.1 - - [29/Sep/2025 23:41:42] "POST /predict HTTP/1.1" 200 -
+[ 2025-09-29 23:41:50,963 ] 97 werkzeug - INFO - 127.0.0.1 - - [29/Sep/2025 23:41:50] "GET /predict HTTP/1.1" 200 -
+[ 2025-09-29 23:42:48,827 ] 79 root - INFO - Custom data converted to DataFrame successfully
+[ 2025-09-29 23:42:48,864 ] 97 werkzeug - INFO - 127.0.0.1 - - [29/Sep/2025 23:42:48] "POST /predict HTTP/1.1" 200 -
+[ 2025-09-29 23:47:42,019 ] 97 werkzeug - INFO - 127.0.0.1 - - [29/Sep/2025 23:47:42] "GET / HTTP/1.1" 200 -
+[ 2025-09-29 23:47:56,852 ] 97 werkzeug - INFO - 127.0.0.1 - - [29/Sep/2025 23:47:56] "GET /predict HTTP/1.1" 200 -
+[ 2025-09-29 23:48:49,933 ] 79 root - INFO - Custom data converted to DataFrame successfully
+[ 2025-09-29 23:48:49,970 ] 97 werkzeug - INFO - 127.0.0.1 - - [29/Sep/2025 23:48:49] "POST /predict HTTP/1.1" 200 -
